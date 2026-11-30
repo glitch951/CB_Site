@@ -1034,12 +1034,49 @@
   }
   function route() { render(pageFromHash() || C.homePage || 'work'); }
 
+  /* Page change: one hard edge rises from the bottom of the screen. Below it
+     is the new page, above it the old one, frozen where it was scrolled to.
+     Pixel insets rather than percentages, because pages are taller than the
+     screen and a percentage wipe would start out of view. */
+  var WIPE_MS = 500, WIPE_EASE = 'cubic-bezier(.65, 0, .25, 1)';
+  var wipeOld = null;
+  function wipeIn(oldPage, oldScroll, built) {
+    if (wipeOld) { wipeOld.remove(); wipeOld = null; }
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    if (reduce || !built.animate) return;
+    var H = main.clientHeight;
+    built.animate(
+      [{ clipPath: 'inset(' + H + 'px 0 0 0)' }, { clipPath: 'inset(0 0 0 0)' }],
+      { duration: WIPE_MS, easing: WIPE_EASE }
+    );
+    if (!oldPage) return;
+    var layer = h('div', { class: 'cb-wipe-old', 'aria-hidden': 'true' }, [oldPage]);
+    layer.style.height = H + 'px';
+    oldPage.style.marginTop = -oldScroll + 'px';
+    main.appendChild(layer);
+    wipeOld = layer;
+    /* fill: forwards keeps the old page fully hidden even if the finish
+       event (and so the removal) arrives a frame late. */
+    layer.animate(
+      [{ clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(0 0 ' + H + 'px 0)' }],
+      { duration: WIPE_MS, easing: WIPE_EASE, fill: 'forwards' }
+    ).onfinish = function () {
+      layer.remove();
+      if (wipeOld === layer) wipeOld = null;
+    };
+  }
+
   function render(page) {
     current = page;
+    if (wipeOld) { wipeOld.remove(); wipeOld = null; }
+    var oldPage = main.querySelector('.cb-page');
+    var oldScroll = main.scrollTop;
     main.innerHTML = '';
     main.scrollTop = 0;
     var built = BUILDERS[page]();
     main.appendChild(built);
+    wipeIn(oldPage, oldScroll, built);
     built.querySelectorAll('.cb-body img').forEach(function (im) {
       im.onerror = function () { im.remove(); };
     });

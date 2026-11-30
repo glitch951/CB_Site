@@ -167,7 +167,11 @@
 
 /* page ---------------------------------------------------------- */
 .cb-main { position: relative; overflow-y: auto; overflow-x: hidden; }
-.cb-page { position: relative; z-index: 1; padding: 56px 96px 110px; max-width: 1180px; animation: cbIn .45s ease both; }
+.cb-page { position: relative; z-index: 1; padding: 56px 96px 110px; max-width: 1180px; }
+/* The outgoing page during a page-change wipe (see wipeIn in s.js). Its own
+   entrance animations must not replay when it is moved in here. */
+.cb-wipe-old { position: absolute; top: 0; left: 0; right: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.cb-wipe-old, .cb-wipe-old * { animation: none !important; }
 @keyframes cbIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 /* Page label: a solid orange tab sitting on a hairline that runs out to the
