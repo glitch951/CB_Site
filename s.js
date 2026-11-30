@@ -230,6 +230,17 @@
     ]);
   }
 
+  /* The snail itself is a CSS mask filled with the text colour, so it follows
+     light/dark without needing a second image. */
+  function studioMark() {
+    var s = C.studio;
+    if (!s || !s.url) return null;
+    return h('a', {
+      class: 'cb-studio', href: s.url, target: '_blank', rel: 'noopener',
+      'aria-label': s.label || 'Sudden Snail', title: s.label || 'Sudden Snail'
+    }, [h('span', { class: 'cb-studio-mark', 'aria-hidden': 'true' })]);
+  }
+
   function build() {
     app = h('div', { id: 'cb-app' });
     var portrait = h('div', { class: 'cb-portrait' });
@@ -246,6 +257,7 @@
         railExtras()
       ]),
       h('div', { class: 'cb-rail-bottom' }, [
+        studioMark(),
         h('div', { class: 'cb-social' }, (C.social || []).map(function (s) {
           return h('a', { href: s.url, target: '_blank', rel: 'noopener', text: s.label });
         })),

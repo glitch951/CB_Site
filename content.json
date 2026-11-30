@@ -13,6 +13,10 @@
   "portraitAllowOverlap": false,
   "//portraitAlign": "'center' (default) floats each portrait vertically centered; 'top' or 'bottom' pins it to that edge instead.",
   "portraitAlign": "center",
+  "studio": {
+    "label": "Sudden Snail",
+    "url": "https://suddensnail.com/"
+  },
   "social": [
     {
       "label": "X",

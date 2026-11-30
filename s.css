@@ -125,13 +125,35 @@
   padding: 10px 0 10px 14px;
   border-left: 2px solid transparent;
   opacity: .65;
-  transition: opacity .15s ease, border-color .15s ease;
 }
-.cb-nav a:hover { opacity: 1; }
 .cb-nav a.is-active { opacity: 1; font-weight: 700; border-left-color: var(--orange); }
+/* Hard highlight, no easing. Esoteric Black on orange in both themes:
+   cream on orange is only ~3.6:1 at this text size. */
+#cb-app .cb-nav a:hover, #cb-app .cb-nav a:focus-visible {
+  opacity: 1; background: var(--orange); color: #020E16;
+  border-left-color: var(--orange); outline: none;
+}
 
 .cb-bio { font-family: 'Source Serif 4', Georgia, serif; font-size: 15px; line-height: 1.6; opacity: .75; }
 .cb-rail-bottom { display: flex; flex-direction: column; gap: 16px; }
+/* studio credit: the Sudden Snail mark on its own */
+.cb-studio { display: block; width: fit-content; }
+.cb-studio-mark {
+  display: block; width: 34px; aspect-ratio: 200 / 372; flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask: url('images/sudden-snail-logo-small.png') center / contain no-repeat;
+          mask: url('images/sudden-snail-logo-small.png') center / contain no-repeat;
+}
+#cb-app .cb-studio:hover, #cb-app .cb-studio:focus-visible { color: var(--orange); outline: none; }
+/* "Sudden": the snail darts forward with a small overshoot, then holds. */
+.cb-studio:hover .cb-studio-mark, .cb-studio:focus-visible .cb-studio-mark {
+  animation: cbDart .26s cubic-bezier(.2, 1.6, .4, 1) forwards;
+}
+@keyframes cbDart { from { transform: translateX(0); } to { transform: translateX(5px); } }
+@media (prefers-reduced-motion: reduce) {
+  .cb-studio:hover .cb-studio-mark, .cb-studio:focus-visible .cb-studio-mark { animation: none; }
+}
+
 .cb-social { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 .cb-social a { text-decoration: none; border-bottom: 1px solid var(--orange); padding-bottom: 2px; }
 .cb-copy { font-size: 11px; opacity: .5; line-height: 1.5; }
@@ -335,8 +357,15 @@
 .cb-list { margin-top: 30px; }
 .cb-list > *:first-child, .cb-list > .cb-acc:first-child { border-top: none; }
 .cb-list > .cb-row:first-child { padding-top: 4px; }
-.cb-row { display: grid; gap: 24px; padding: 22px 0; border-top: 1px solid rgba(2, 14, 22, .14); text-decoration: none; align-items: baseline; }
-.cb-row:hover { background: rgba(2, 14, 22, .035); }
+.cb-row { position: relative; display: grid; gap: 24px; padding: 22px 0; border-top: 1px solid rgba(2, 14, 22, .14); text-decoration: none; align-items: baseline; }
+/* Hover marker for rows, cards and the press hero: a hard orange bar in the
+   page gutter, so nothing inside shifts and nothing fades. */
+.cb-row::before, .cb-card::before, .cb-hero::before {
+  content: ''; position: absolute; left: -16px; top: 0; bottom: 0; width: 3px;
+  background: var(--orange); visibility: hidden;
+}
+.cb-row:hover::before, .cb-card:hover::before, .cb-hero:hover::before { visibility: visible; }
+.cb-hero::before { bottom: 34px; }
 .cb-row-work { grid-template-columns: 78px 1fr; }
 .cb-row-press { grid-template-columns: 150px minmax(0,1fr) 112px; padding: 14px 0; align-items: center; }
 .cb-press-sum {
@@ -353,6 +382,7 @@
 .cb-thumb.is-small img, .cb-thumb.is-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 .cb-hero {
+  position: relative;
   display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 34px;
   align-items: start; margin-top: 34px; text-decoration: none;
   padding-bottom: 34px; border-bottom: 1px solid var(--rule);
@@ -366,7 +396,7 @@
 .cb-hero-txt .cb-postmeta { margin-top: 0; }
 .cb-hero-title {
   margin: 0; font-size: 34px; line-height: 1.1; font-weight: 800; letter-spacing: -.03em;
-  text-wrap: pretty; transition: color .2s ease;
+  text-wrap: pretty;
 }
 .cb-hero-sum {
   margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 16px;
@@ -518,8 +548,7 @@
 
 /* devlog cards --------------------------------------------------- */
 .cb-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px 30px; margin-top: 26px; }
-.cb-card { display: flex; flex-direction: column; gap: 14px; text-decoration: none; padding-top: 16px; border-top: 1px solid rgba(2, 14, 22, .2); }
-.cb-card:hover { opacity: .75; }
+.cb-card { position: relative; display: flex; flex-direction: column; gap: 14px; text-decoration: none; padding-top: 16px; border-top: 1px solid rgba(2, 14, 22, .2); }
 .cb-card .cb-thumb { aspect-ratio: 16 / 9; border: 1px solid rgba(2, 14, 22, .14); border-radius: 7px; background: repeating-linear-gradient(135deg, rgba(2, 14, 22, .04), rgba(2, 14, 22, .04) 9px, transparent 9px, transparent 18px); overflow: hidden; }
 .cb-card-txt { display: flex; flex-direction: column; gap: 8px; }
 .cb-card .cb-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -638,7 +667,6 @@
 #cb-app.is-dark .cb-acc,
 #cb-app.is-dark .cb-card,
 #cb-app.is-dark .cb-chapter-h { border-color: var(--rule); }
-#cb-app.is-dark .cb-row:hover { background: var(--soft); }
 #cb-app.is-dark .cb-body { column-rule-color: var(--rule); }
 #cb-app.is-dark .cb-body img,
 #cb-app.is-dark .cb-figure img,
