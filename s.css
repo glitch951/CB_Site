@@ -449,8 +449,9 @@
   font-family: 'Source Serif 4', Georgia, serif; font-size: 17px; line-height: 1.6;
 }
 .cb-insp-group li { margin: 4px 0; }
-/* no section heading above it any more, so the gap does the separating */
-.cb-insp-note.is-intro { margin-top: 64px; margin-bottom: 6px; }
+/* Closes the Top 11 list with the same hairline the rows use, then gives
+   the prose room before it starts. */
+.cb-insp-note.is-intro { margin-top: 0; padding-top: 40px; border-top: 1px solid var(--rule); margin-bottom: 6px; }
 .cb-insp-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .cb-insp-note a:hover { color: var(--orange); }
 .cb-insp-note {
