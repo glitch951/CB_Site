@@ -38,7 +38,14 @@
   "railExtras": [
     {
       "label": "Collaborators",
-      "url": "https://esotericebb.com/#collaborators"
+      "url": "https://esotericebb.com/#collaborators",
+      "links": [
+        { "label": "Sound Respawn", "url": "https://soundrespawn.com/" },
+        { "label": "Oscar Westberg", "url": "https://oscarwestberg.se/" },
+        { "label": "Anders Bach", "url": "http://andersbach.cargo.site/" },
+        { "label": "Gibbet Games", "url": "https://gibbetgames.com/" },
+        { "label": "Speldosa", "url": "https://www.speldosa.com/" }
+      ]
     }
   ],
   "//work-visual": "Work rows show each game's vertical (2:3) Steam library capsule in a rail beside the list on wide screens; clicking a row swaps the art, top row shown by default. The art is derived automatically from the Steam store link - add a 'visual' URL to override it, or for non-Steam work. Rows with neither show nothing in the rail.",

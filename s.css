@@ -84,6 +84,13 @@
 .cb-extras { display: flex; flex-direction: column; gap: 8px; }
 .cb-extras a { font-size: 14px; text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 4px; opacity: .8; }
 .cb-extras a:hover { opacity: 1; border-bottom-color: var(--orange); }
+/* collaborator links under "Collaborators": bare text, one line each */
+.cb-extra-sub { display: flex; flex-direction: column; gap: 4px; }
+#cb-app .cb-extra-sub a {
+  font-size: 13px; border: none; padding: 0; opacity: .6;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#cb-app .cb-extra-sub a:hover, #cb-app .cb-extra-sub a:focus-visible { opacity: 1; color: var(--orange); outline: none; }
 .cb-extra-text { font-size: 13px; line-height: 1.55; opacity: .65; }
 
 /* rail ---------------------------------------------------------- */

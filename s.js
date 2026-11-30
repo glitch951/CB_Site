@@ -176,10 +176,17 @@
   function railExtras() {
     var items = C.railExtras || [];
     if (!items.length) return null;
-    return h('div', { class: 'cb-extras' }, items.map(function (x) {
-      if (x.url) return h('a', { href: x.url, target: '_blank', rel: 'noopener', text: x.label });
-      return h('div', { class: 'cb-extra-text', html: x.label });
-    }));
+    var out = [];
+    items.forEach(function (x) {
+      if (x.url) out.push(h('a', { href: x.url, target: '_blank', rel: 'noopener', text: x.label }));
+      else out.push(h('div', { class: 'cb-extra-text', html: x.label }));
+      if ((x.links || []).length) {
+        out.push(h('div', { class: 'cb-extra-sub' }, x.links.map(function (l) {
+          return h('a', { href: l.url, target: '_blank', rel: 'noopener', text: l.label });
+        })));
+      }
+    });
+    return h('div', { class: 'cb-extras' }, out);
   }
 
   var THEME_KEY = 'cb-theme';
