@@ -145,14 +145,6 @@
           mask: url('images/sudden-snail-logo-small.png') center / contain no-repeat;
 }
 #cb-app .cb-studio:hover, #cb-app .cb-studio:focus-visible { color: var(--orange); outline: none; }
-/* "Sudden": the snail darts forward with a small overshoot, then holds. */
-.cb-studio:hover .cb-studio-mark, .cb-studio:focus-visible .cb-studio-mark {
-  animation: cbDart .26s cubic-bezier(.2, 1.6, .4, 1) forwards;
-}
-@keyframes cbDart { from { transform: translateX(0); } to { transform: translateX(5px); } }
-@media (prefers-reduced-motion: reduce) {
-  .cb-studio:hover .cb-studio-mark, .cb-studio:focus-visible .cb-studio-mark { animation: none; }
-}
 
 .cb-social { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 .cb-social a { text-decoration: none; border-bottom: 1px solid var(--orange); padding-bottom: 2px; }
@@ -178,13 +170,19 @@
 .cb-page { position: relative; z-index: 1; padding: 56px 96px 110px; max-width: 1180px; animation: cbIn .45s ease both; }
 @keyframes cbIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
-.cb-masthead { display: flex; align-items: center; gap: 18px; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
-.cb-kicker { font-family: var(--tiny); font-weight: var(--tiny-weight); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
-.cb-masthead .cb-fill { flex: 1; height: 1px; background: rgba(2, 14, 22, .2); }
+/* Page label: a solid orange tab sitting on a hairline that runs out to the
+   right, the same hard orange as the nav hover. */
+.cb-masthead { display: flex; border-bottom: 1px solid var(--orange); }
+.cb-kicker {
+  background: var(--orange); color: #020E16;
+  font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  padding: 6px 12px 5px;
+}
 .cb-note { font-family: var(--tiny); font-weight: var(--tiny-weight); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .55; }
 
 .cb-title.is-post { font-size: 64px; max-width: 20ch; }
 .cb-title.is-mid { font-size: 54px; max-width: 22ch; }
+.cb-title.is-first { margin-top: 0; }
 .cb-postmeta {
   display: flex; gap: 14px; margin-top: 34px;
   font-family: var(--tiny); font-weight: var(--tiny-weight); font-size: 12px;
@@ -440,7 +438,8 @@
   font-family: 'Source Serif 4', Georgia, serif; font-size: 17px; line-height: 1.6;
 }
 .cb-insp-group li { margin: 4px 0; }
-.cb-insp-note.is-intro { margin-top: 20px; margin-bottom: 6px; }
+/* no section heading above it any more, so the gap does the separating */
+.cb-insp-note.is-intro { margin-top: 64px; margin-bottom: 6px; }
 .cb-insp-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .cb-insp-note a:hover { color: var(--orange); }
 .cb-insp-note {
@@ -660,9 +659,7 @@
 #cb-app.is-dark .cb-rail { background: rgba(2, 14, 22, .6); border-right-color: var(--rule); }
 #cb-app.is-dark .cb-topbar { background: rgba(2, 14, 22, .94); border-bottom-color: var(--rule); }
 #cb-app.is-dark .cb-hr,
-#cb-app.is-dark .cb-sep div,
-#cb-app.is-dark .cb-masthead .cb-fill { background: var(--rule); }
-#cb-app.is-dark .cb-masthead { border-bottom-color: var(--ink); }
+#cb-app.is-dark .cb-sep div { background: var(--rule); }
 #cb-app.is-dark .cb-row,
 #cb-app.is-dark .cb-acc,
 #cb-app.is-dark .cb-card,

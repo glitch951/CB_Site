@@ -597,8 +597,9 @@
 
   function pageInspirations() {
     var ins = C.inspirations || {};
-    var page = h('div', { class: 'cb-page' }, [masthead('Inspirations')]);
-    if (ins.title) page.appendChild(h('h2', { class: 'cb-title is-mid', text: ins.title }));
+    /* No masthead here: the big title already names the page. */
+    var page = h('div', { class: 'cb-page' });
+    if (ins.title) page.appendChild(h('h2', { class: 'cb-title is-mid is-first', text: ins.title }));
     if (ins.standfirst) page.appendChild(h('p', { class: 'cb-standfirst', text: ins.standfirst }));
 
     var list = h('div', { class: 'cb-list' });
@@ -633,9 +634,6 @@
        closing prose notes. All content-driven from content.json. */
     var eso = ins.esoteric;
     if (eso && (eso.groups || []).length) {
-      page.appendChild(h('div', { class: 'cb-sep' }, [
-        h('span', { text: eso.title || 'Esoteric Inspirations' }), h('div', {})
-      ]));
       if (eso.intro) page.appendChild(h('p', { class: 'cb-insp-note is-intro', html: eso.intro }));
       var cols = h('div', { class: 'cb-insp-extra' });
       (eso.groups || []).forEach(function (g) {
