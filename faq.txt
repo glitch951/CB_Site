@@ -68,7 +68,7 @@ Primarily PC as of now. I'm very interested in bringing the game to consoles, an
 I'm using one right now, so you're damn right it does. In fact, it supports a wide variety of weird aspect ratios. So go nuts! The UI might get a little cramped if you play taller than 16:10 though, so keep that in mind. I am trusting you with this power.
 
 ## Minimum Spec Requirements?
-Check the steam page for an up-to-date suggested spec sheet. But it shouldn't be too heavy on the average computer. It should also run smoothly on the Steam Deck!
+Check the Steam page for an up-to-date suggested spec sheet. But it shouldn't be too heavy on the average computer. It should also run smoothly on the Steam Deck!
 
 ## Will the game be fully subtitled?
 I don't think I'll have time to implement complete subtitles for all audio (i.e. complete accessibility for deaf people), even if that would be neat. But all narrative content, and all information required to play the game, will be presented in text.
@@ -77,7 +77,7 @@ I don't think I'll have time to implement complete subtitles for all audio (i.e.
 Unity!
 
 ## How did you do the environments?
-The backgrounds are 3D geometry that's been UVmapped from the fixed orthographic perspective used in-game. A hand-drawn texture is then projected onto the world, along with real-time lighting. All dynamic objects, including characters, are cell-shaded/outlined.
+The backgrounds are 3D geometry that's been UVmapped from the fixed orthographic perspective used in-game. A hand-drawn texture is then projected onto the world, along with real-time lighting. All dynamic objects, including characters, are cel-shaded/outlined.
 
 In the early days I used to do this all by myself, and it didn't look great. Now I'm working with a team of wonderful artists who create the visuals, and [**they're all amazing**](#collaborators).
 
@@ -142,7 +142,7 @@ And it's called a 'tree' because of the shape of it. Each quest branches off int
 ## What about character creation?
 You get to pick your ability scores at the start. Then you choose two ability scores to be 'proficiencies' in. Finally, you choose your background.
 
-It's important to note: all background choices are canon. As in, if you read them from start to finish, you get a story about the Cleric's entire childhood and youth adult life. Your choice here only impacts which stats are boosted.
+It's important to note: all background choices are canon. As in, if you read them from start to finish, you get a story about the Cleric's entire childhood and young adult life. Your choice here only impacts which stats are boosted.
 
 There are some presets you can choose from as well, but really, you only play as THE CLERIC. It's funny, I've spent two years researching this exact subject for my thesis, and I've found some divisive results. Obviously being able to make any character you want should be ideal in an RPG. But the problem comes with granting positive agency to those choices. Especially in narrative form. To successfully provide strong agency to choices you need to be able to provide meaningful feedback. And to do that for a completely customized character in a digital product is...
 
@@ -169,7 +169,7 @@ It's essentially another mechanical layer to interact with, giving some more dep
 ## Instead of using and displaying the 6 skill scores during conversations, rolls and equipment, is there any plan to replace them with or also use them in conjunction with the 18 skills?
 I did originally plan to use the skills, but I ran into a number of problems. For example, I wanted the chimes to be balanced, so each voice was a valid choice. But if I took the original 5e skills, then STR just gets Athletics (and possibly intimidation), while CON gets nothing. And if I make use of varying modifiers on the skills (i.e. allow skills to be rolled with non-normal ability scores depending on the situation) then it makes for a headache in UI and design.
 
-I realized the only thing I really lost by abstracting the skills into the ability scores was the player choice of proficiency in character creation. Which is a big deal. But considering I'm doing a bunch of weird stuff with the ability scores, like blurring the line between the physical and mental stats, and changing core mechanics in 5e, I realized this will actually give a smoother experience. And I did end up re-adding proficiencies as well, except as an abstract ability score proficiency. So you get to choose two stats at character creation that get your proficiency bonus added to every roll for the entire game. These are essentially the ability scores your cleric are 'good' at.
+I realized the only thing I really lost by abstracting the skills into the ability scores was the player choice of proficiency in character creation. Which is a big deal. But considering I'm doing a bunch of weird stuff with the ability scores, like blurring the line between the physical and mental stats, and changing core mechanics in 5e, I realized this will actually give a smoother experience. And I did end up re-adding proficiencies as well, except as an abstract ability score proficiency. So you get to choose two stats at character creation that get your proficiency bonus added to every roll for the entire game. These are essentially the ability scores your cleric is 'good' at.
 
 ## Can you increase your stats by leveling up?
 You get 1 ability score increase per level up.
@@ -231,7 +231,7 @@ Yeah, that's basically the Charisma route. Say whatever you need to say to make 
 The meaning is very esoteirc (sic) and deeply rooted in the setting. Plus it sounds cool. But in short, it essentially means something akin to: 'somebody popped the **fucking balloon** and now the party's over'.
 
 ## What are some of the inspirations for EBB?
-Planescape: Torment and Disco Elysium, primarily! Both in design and gameplay, as well as the wonderful 2e sourcebooks and modules of the Planescape settings itself. I highly recommend reading **DEAD GODS**. It's great.
+Planescape: Torment and Disco Elysium, primarily! Both in design and gameplay, as well as the wonderful 2e sourcebooks and modules of the Planescape setting itself. I highly recommend reading **DEAD GODS**. It's great.
 
 Then there's Troika, with Arcanum in particular being a game that really opened my eyes to RPG design (you're damn right you can 'speak with dead' on every corpse in EBB!), the style and comedy of Terry Pratchett (Discworld in particular), the wonderful (and objectively perfect) fantasy design of Heroes III, and many more I can't seem to recall at the moment.
 
@@ -250,7 +250,7 @@ It's supposed to ride that line between stupid and engaging. Does it succeed? We
 ## What kind of races exist in the game?
 The world of JOR is kind of weird, since its sentient people are essentially just a mix of a bunch of different 'folk' from other fantasy worlds. Like, literally, there are no native creatures to this world. Everyone arrived through the so-called Gates of Jor ~1500-3000 years ago. The idea is then that any fantasy creature could potentially exist on Jor, like a slightly more grounded version of Planescape.
 
-But as for the main sentient ones featured in Ebb, you've got all the standard 5e races (humans/dwarves/elves/etc). Then, for some examples just off the top of my head, you've got a large collections of merfolk in the underwater Gravity Flip cities, catfolk sailors who mostly live on the Deep Isles, the elemental cultures of Kargamesh, the Golden Horde celestials, and the industrial devils of Bloodcity Bay. But that's just scratching the surface.
+But as for the main sentient ones featured in Ebb, you've got all the standard 5e races (humans/dwarves/elves/etc). Then, for some examples just off the top of my head, you've got a large collection of merfolk in the underwater Gravity Flip cities, catfolk sailors who mostly live on the Deep Isles, the elemental cultures of Kargamesh, the Golden Horde celestials, and the industrial devils of Bloodcity Bay. But that's just scratching the surface.
 
 Imagine if every fantasy trope tried to invade a newly formed fantasy realm, and then they all got sort of stuck there for a thousand years. That's the short pitch.
 
@@ -262,7 +262,7 @@ The most common type of Esoteric Event is the Esoteric Pocket. These are specifi
 The Cleric will not encounter many of these, since the game takes place entirely in Norvik. But there are still many stable Esoteric Pockets littered around the city. You get to learn about all this weird lore if you play with high INT.
 
 ## Do the backgrounds actually affect anything other than stats?
-Mechanically, the backgrounds just affects your stats. Although, if read chronologically, the backgrounds actually show the canon backstory of The Cleric. Just a little trick to incorporate exposition into the character creator.
+Mechanically, the backgrounds just affect your stats. Although, if read chronologically, the backgrounds actually show the canon backstory of The Cleric. Just a little trick to incorporate exposition into the character creator.
 
 ## The encounter with the assassin in the first demo will still be in the final game but just revised, right?
 Yes. Although it'll be in a different location. So you'll have to keep your eyes open.

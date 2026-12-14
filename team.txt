@@ -51,7 +51,7 @@ link: X | https://twitter.com/oscarwestberg
 role: Producer & Artist
 image: jonna-traff.png
 href: https://www.artstation.com/jonnatraff
-tagline: worldsculpter and coordinator plus extra
+tagline: worldsculptor and coordinator plus extra
 link: ArtStation | https://www.artstation.com/jonnatraff
 
 === Collaborators ===
