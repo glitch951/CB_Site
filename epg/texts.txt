@@ -1,0 +1,150 @@
+#Browser tab, and the text when you share the link
+#Change these in index.html too, since Discord and Google only look there.
+page.title = Esoteric Picture Generator
+page.description = Drop in an Esoteric Ebb save and get a picture out of it!
+
+#Start. The third one is for phones
+start.drop = Drop your save here!
+start.click = (or click to find it)
+start.phone = Choose your save
+start.find = Where are my saves?
+back = Back
+
+#Find my saves, computer
+find.title = Where are my saves?
+find.how = It's different on different platforms, but...
+find.open = Copy folder path and open a window
+find.private = ^this is the default path, on Windows at least.
+find.deck = On Steam Deck: {path}
+
+#Find my saves, phone. The stuff in [ ] is the link
+find.phone.title = Get your save from Steam Cloud (at least I think this is how it works - otherwise, please use the page from a PC)
+find.phone.how = Sign in on [Steam's cloud page], find Esoteric Ebb and download a file that ends in .es3. Then come back and choose it here.
+find.phone.choose = Choose a save
+
+#List of saves
+saves.load = - Load File -
+
+#Loading
+reading = Reading your save
+
+#Errors
+error.other = Choose another save
+error.damaged = That save is damaged and can't be read.
+error.wrong = That file isn't an Esoteric Ebb save. I think. Might be something wrong with it?
+error.settings = That's the settings file I think, not a save. Saves are in the SaveFiles folder.
+error.empty = There are no saves in that folder.
+error.load = Something didn't load. Try again.
+error.save = The picture couldn't be saved. Try again.
+
+#Next to the picture. The tabs only show on phones and small windows
+tab.pose = Pose
+tab.gear = Gear
+tab.show = Details
+tab.cloth = Background
+head.pose = Pose
+head.style = Style
+head.cloth = Background
+head.show = Details
+style.fill = Filled in
+style.line = Lineart
+cloth.black = Esoteric Black
+cloth.paper = Esoteric Paper
+cloth.white = Full White
+download = Download Your Picture
+download.busy = Drawing it in full size
+download.ready = Ready, press to save!
+another = Another save
+
+#Poses
+pose.Arms_raised = Arms raised
+pose.Crossbow = Crossbow
+pose.One_hand = One hand
+pose.Over_the_shoulder = Over the shoulder
+pose.Planted = Planted
+pose.Salute = Salute
+pose.Spell = Spell
+pose.Thumbs_up = Thumbs up
+pose.Two_hands = Two hands
+
+#Items
+items.held = Held item
+items.worn = Equipped
+items.change = Change items
+items.none = Nothing
+items.missing = Not looted
+items.hand = In his hand
+items.under = Underneath
+items.Head = Helmets
+items.Weapon = Weapons
+items.Misc = Misc
+items.count = {used} of {all}
+items.full = All slots are full. Take something off first.
+items.more = Unlimited Equips!
+
+#Stuff you can turn off
+part.title = Level and title
+part.stats = Ability scores
+part.sheet = Stats
+part.feats = Feats
+part.bars = Class and politics
+part.zero = Stats visible at 0
+part.dots = Unfound quests
+edit = Edit
+edit.dots = Edit quests
+lines.bent = Bent lines
+lines.shuffle = Shuffle
+
+#The menus
+done = Done
+undo = Undo changes
+remove = Remove
+title.level = Level
+title.small = Before the title
+title.name = Title
+sheet.add = Add
+sheet.own = Your own
+sheet.new = New stat
+feats.add = Add a feat
+feats.new = New feat
+
+#Quest menu
+quests.title = Quests
+quests.dot = Not found
+quests.open = Found
+quests.done = Finished
+quests.show = Show this quest
+quests.paint = Feat Equipped
+quests.tip = Drag a quest to move it. Press a line to bend it.
+quests.back = Rest this quest
+quests.allback = Rest all quests
+quests.undo = Undo this quest
+quests.allundo = Undo all quests
+
+#Text in the picture
+print.level = Lv
+print.stats = Stats
+print.feats = Feats
+stat.hp = Hit Points
+stat.dice = Hit Dice
+stat.proficiency = Proficiency
+stat.xp = Experience
+stat.day = Day
+stat.crowns = Crowns
+stat.channel = Channel Divinity
+stat.exhaustion = Exhaustion
+stat.quests = Quests Finished
+
+#Only for screen readers
+aloud.picture = Your cleric and your quests
+aloud.edit = Edit {name}
+aloud.change = Change {name}
+aloud.up = {name} up
+aloud.down = {name} down
+aloud.proficient = Proficient in {name}
+aloud.statname = Name of stat {number}
+aloud.statvalue = Value of {name}
+aloud.featname = Name of feat {number}
+aloud.previous = Previous quest
+aloud.next = Next quest
+aloud.shuffle = Shuffle the lines

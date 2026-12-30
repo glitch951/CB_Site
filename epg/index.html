@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#020E16">
+<title>Esoteric Picture Generator</title>
+<meta name="description" content="Drop in an Esoteric Ebb save and get a picture out of it!">
+<meta property="og:title" content="Esoteric Picture Generator">
+<meta property="og:description" content="Drop in an Esoteric Ebb save and get a picture out of it!">
+<meta property="og:image" content="https://epg.esotericebb.com/art/share-questing.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/icon-helm.png">
+<link rel="stylesheet" href="base.css">
+<style>
+/*Light mode*/
+:is([data-cloth=paper], [data-cloth=white]) { --ink: #FBF8E5; --cream: #020E16; --orange: #C94A1C; --grey: #6B6B66; --corner: #A9A89C; --edge: #D5D2BF; --path: #020E16; color-scheme: light; }
+html:is([data-cloth=black], :not([data-cloth])) .on-light, :is([data-cloth=paper], [data-cloth=white]) .on-dark { display: none; } :is([data-cloth=paper], [data-cloth=white]) .drop img { filter: none; } [data-cloth=white] { --ink: #FFFFFF; --edge: #DCDCDC; }
+
+/*Orange is what you can click, same as in the game.*/
+html { --corner: #55646A; --edge: #26343B; --path: var(--dexterity); }
+:root { --high: min(100dvh - 32px, (100vw - 690px) * 1.4); --side: calc((100vw - var(--high) * 5 / 7) / 2); }
+body { overflow: hidden; height: 100dvh; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; }
+#frame { position: fixed; left: 50%; top: 50%; height: var(--high); aspect-ratio: 5 / 7; translate: -50% -50%; pointer-events: none; }
+#shown { display: block; width: 100%; height: 100%; }
+h1 { position: fixed; top: 24px; left: 30px; font-size: 26px; line-height: 1.1; white-space: nowrap; }
+
+.middle { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center; pointer-events: none; }
+.middle > * { pointer-events: auto; }
+.drop { display: grid; justify-items: center; }
+.drop img { height: 33vmin; filter: brightness(.75); }
+.drop:hover img, [data-drag] .drop img { filter: none; }
+.drop strong { font-size: 30px; line-height: 1.1; margin-top: 10px; background: var(--ink); padding: 0 12px; }
+.drop:hover strong, [data-drag] .drop strong { color: var(--orange); }
+.drop > span { background: var(--ink); padding: 0 12px; }
+.line { border-bottom: 4px solid; padding: 0 6px 1px; margin-top: 14px; background: var(--ink); min-height: 36px; }
+.line:hover { color: var(--orange); }
+.words { max-width: 22em; background: var(--ink); padding: 12px; display: grid; gap: 12px; justify-items: center; }
+.words h2 { font-size: 30px; line-height: 1.15; }
+.words code { color: var(--path); font-size: 17px; }
+.words small { font-size: 16px; color: var(--grey); }
+.words a { color: var(--orange); }
+
+/*The load screen*/
+#rows button, #load { color: #DAE5CF; --orange: #E05A28; }
+.saves { position: fixed; inset: 0; margin: auto; width: min(660px, 100% - 28px); height: min(1000px, 100dvh); padding: 3dvh 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 2dvh; justify-items: center; }
+#shot { width: min(600px, 100%, 56dvh); aspect-ratio: 2; object-fit: cover; border-radius: 20px / 24px; background: var(--edge); } #shot:not([src]) { visibility: hidden; }
+#rows { width: 100%; overflow-y: scroll; display: grid; gap: 10px; align-content: start; padding: 4px 16px 4px 4px; }
+#rows button { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 7px 8px 7px 20px; border: solid transparent; border-width: 8px 10px 8px 20px; border-image: url(art/save-row.webp) 50 50 50 100 fill; font-size: clamp(20px, 2.3dvh, 25px); line-height: 1.12; }
+#rows span { overflow-wrap: anywhere; } #rows time { white-space: pre; text-align: right; flex: none; } #rows [aria-pressed=true] span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#rows button:focus-visible { outline-offset: -4px; } @media (hover: hover) { #rows button:hover span, #load:hover { color: var(--orange); } }
+#rows::-webkit-scrollbar { width: 10px; } #rows::-webkit-scrollbar-track { background: linear-gradient(var(--edge), var(--edge)) center / 3px 100% no-repeat; } #rows::-webkit-scrollbar-thumb { background: var(--cream); border-radius: 5px; min-height: 48px; } #rows::-webkit-scrollbar-thumb:hover { background: var(--orange); }
+@supports not selector(::-webkit-scrollbar) { #rows { scrollbar-color: var(--cream) transparent; } }
+#load { min-width: 300px; text-align: center; font-size: clamp(30px, 4.2dvh, 44px); line-height: 1; font-variant-caps: small-caps; border: solid transparent; border-width: 14px 20px 22px; border-image: url(art/load-file.webp) 50 54 65 42 fill; padding: 4px 10px 8px; }
+.foot { position: fixed; bottom: 26px; right: 3vw; }
+
+[data-step=reading] .middle { bottom: auto; top: calc(50dvh - var(--high) / 2); height: calc(var(--high) * .78); }
+
+/*The options*/
+.side { position: fixed; top: 0; bottom: 0; width: var(--side); overflow-y: auto; padding: 24px 24px; display: flex; flex-direction: column; gap: 20px; scrollbar-width: thin; scrollbar-color: var(--grey) transparent; }
+.side > * { width: 100%; max-width: 400px; } /*As wide as possible without scrolling*/ .left > * { --tall: 100dvh; max-width: clamp(290px, (var(--tall) - 350px) * .5625 + 18px, 400px); }
+.left { left: 0; align-items: flex-end; } .right { right: 0; align-items: flex-start; }
+.side h2 { font-size: 27px; font-variant-caps: small-caps; line-height: 1; font-weight: normal; border-bottom: 3px solid; padding-bottom: 5px; margin-bottom: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 12px 10px; }
+.grid button { --b: var(--corner); display: grid; justify-items: center; align-content: start; text-align: center; font-size: 17px; line-height: 1.1; gap: 5px; }
+.grid :is(img, i) { width: 100%; box-sizing: border-box; padding: 7px; object-fit: contain; background-repeat: no-repeat; background-size: 16px 3px, 3px 16px, 16px 3px, 3px 16px, 16px 3px, 3px 16px, 16px 3px, 3px 16px;
+  background-image: linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0), linear-gradient(var(--b) 0 0);
+  background-position: 0 0, 0 0, 100% 0, 100% 0, 0 100%, 0 100%, 100% 100%, 100% 100%; }
+.poses img, .styles img { aspect-ratio: .75; } .items img { aspect-ratio: 1; max-width: 92px; }
+.cloths i { display: block; width: 60px; height: 60px; padding: 9px; } .cloths i::before { content: ''; display: block; box-sizing: border-box; height: 100%; border: 1.5px solid var(--corner); border-radius: 9px; background: var(--block); }
+:is([data-cloth=paper], [data-cloth=white]) .items img.none { content: url(art/placeholder-dark.webp); }
+@media (hover: hover) { .grid button:hover { --b: var(--cream); } }
+.grid [aria-pressed=true] { --b: var(--orange); }
+.poses [aria-pressed=true], .styles [aria-pressed=true], .cloths [aria-pressed=true] { color: var(--orange); }
+.items [aria-pressed=true] { color: var(--orange); } .grid .missing[aria-pressed=false] img { filter: grayscale(1) opacity(.45); } .missing[aria-pressed=false] { color: var(--grey); } @media (hover: hover) { .items button:hover { color: var(--orange); } }
+.side small { font-size: 14px; color: var(--grey); }
+.text { color: var(--grey); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; min-height: 32px; } .text:hover { color: var(--orange); }
+/*Held item and Equipped*/
+.pair { display: flex; gap: 18px; align-items: end; border-bottom: 3px solid; margin-bottom: 12px; } .pair button { font-size: 25px; font-variant-caps: small-caps; line-height: 1; padding: 0 0 6px; margin-bottom: -3px; border-bottom: 5px solid transparent; }
+.pair [aria-pressed=true] { color: var(--orange); border-color: var(--orange); } .pair button:hover { color: var(--orange); } .pair .full, .pair .brief { margin-left: auto; font: bold 18px/1.2 Averia; color: var(--orange); white-space: nowrap; } .pair .brief { font: 17px/1.2 Averia; color: var(--grey); text-decoration: underline; text-underline-offset: 4px; }
+/*Always the same height, so that nothing jumps around.*/
+.now { height: 172px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--grey) transparent; }
+.full, .full[hidden] { display: none; } [data-edit=items] .full:not([hidden]) { display: block; } [data-edit=items] .brief { display: none; } [data-edit=items] .right section:not(.t-gear) { display: none; }
+[data-part=worn] > .rings { margin-bottom: 10px; } .slot { margin-bottom: 18px; } .slot h3 { display: flex; justify-content: space-between; font-size: 20px; font-weight: normal; line-height: 1.2; border-bottom: 2px solid var(--edge); margin-bottom: 10px; } small:empty { display: none; }
+html:not([data-ready]) body { visibility: hidden; }
+.rings { display: grid; grid-template-columns: 1fr auto; gap: 0 8px; } .rings .text::before { display: none; } .rings .text { font-size: 17px; } .rings button { font-size: 17px; }
+.cloths, .styles { grid-template-columns: repeat(3, 1fr); }
+.left .items, .right .items { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); } .right .now .items { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 8px; } .grid button { min-width: 0; grid-template-columns: minmax(0, 1fr); } .side .items button { font-size: 15px; }
+.rings button { display: flex; align-items: center; gap: 9px; min-height: 31px; line-height: 1.1; }
+.rings button::before { content: ''; flex: none; width: 17px; height: 17px; border-radius: 50%; border: 3px solid; }
+.rings [aria-pressed=true]::before { background: currentColor; } .rings [aria-pressed=false] { color: var(--grey); } .rings button:hover { color: var(--orange); }
+.right { bottom: 132px; padding-bottom: 0; } .done { position: fixed; right: 0; bottom: 0; width: var(--side); height: 132px; padding: 0 24px 22px; display: grid; justify-items: start; align-content: end; gap: 10px; }
+.get { font-size: 30px; font-weight: bold; border-bottom: 5px solid var(--orange); line-height: 1.2; } .get:hover { color: var(--orange); }
+.again { min-height: 36px; } .again:hover { color: var(--orange); }
+/*On top of everything, so that nothing jumps around.*/
+.note { position: absolute; bottom: 100%; left: 0; right: 0; z-index: 3; background: var(--ink); color: var(--orange); border-top: 3px solid; padding: 10px 24px 12px; line-height: 1.2; } .note:empty { display: none; } .stuffed h3 span:last-child { color: var(--orange); }
+.tabs { display: none; }
+
+/*Changing things by hand*/
+#spots { position: absolute; inset: 0; container-type: inline-size; pointer-events: auto; }
+#spots > * { position: absolute; }
+.block:not([data-near=stats]):hover { box-shadow: 0 3px 0 var(--orange); }
+.quest { border-radius: 50%; touch-action: none; cursor: grab; } .quest[data-held] { cursor: grabbing; }
+.quest.gone { opacity: 0; border: 2px dashed var(--grey); cursor: pointer; } #spots:hover .gone { opacity: 1; }
+#spots svg { inset: 0; width: 100%; height: 100%; pointer-events: none; } #spots polyline { fill: none; stroke: transparent; stroke-width: 56; pointer-events: stroke; cursor: pointer; }
+@media (hover: hover) { #spots polyline:hover { stroke: var(--orange); stroke-width: 14; } }
+.tip { font-size: 17px; line-height: 1.2; color: var(--grey); margin-top: 8px; } .quest:hover, .quest[aria-pressed=true] { box-shadow: 0 0 0 3px var(--orange); }
+.arrow { display: grid; place-items: center; color: var(--grey); touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.arrow::before { content: ''; width: 9px; height: 14px; background: currentColor; clip-path: polygon(0 50%, 100% 0, 100% 100%); }
+.arrow.right::before { clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.arrow.up::before, .arrow.down::before { width: 1.9cqw; height: 1.1cqw; clip-path: polygon(50% 0, 100% 100%, 0 100%); } .arrow.down::before { clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.arrow.up { align-items: start; } .arrow.down { align-items: end; } .arrow:hover { color: var(--orange); }
+#spots .arrow { z-index: 2; } .quest { z-index: 1; } #spots .left::before, #spots .right::before { width: .75cqw; height: 1.2cqw; }
+.zero { font: 1.4cqw/1 Averia; color: var(--grey); pointer-events: none; padding: 0 .3cqw; border-bottom: .3cqw solid var(--edge); }
+/*Only show these when the mouse is close*/
+#spots .arrow, .zero { opacity: 0; transition: opacity 0s .3s; }
+/*Keep the arrows while the mouse is inside or the menu is open*/
+:is(#spots:has([data-near=stats]:is(:hover, :focus-visible)), [data-edit=stats] #spots) .arrow[data-near=stats],
+:is(#spots:has([data-near=bars]:is(:hover, :focus-visible)), [data-edit=bars] #spots) :is(.arrow[data-near=bars], .zero) { opacity: 1; transition-delay: 0s; }
+#spots .area { pointer-events: auto; }
+/*No mouse, so click to open the menu instead.*/
+@media (hover: none) { #spots .arrow, .zero { display: none; } }
+/*Only show the empty dots with the arrows*/
+#spots .ring { width: auto; height: auto; z-index: 2; } #spots .ring::before { box-sizing: border-box; width: 1.15cqw; height: 1.15cqw; border: .15cqw solid; opacity: 0; transition: opacity 0s .3s; } #spots .ring[aria-pressed=true]::before { background: none; border-color: transparent; }
+:is(#spots:has([data-near=stats]:is(:hover, :focus-visible)), [data-edit=stats] #spots) .ring::before { opacity: 1; transition-delay: 0s; } @media (hover: hover) { #spots .ring:hover::before { border-color: var(--orange) !important; color: var(--orange); } } .over { font-size: 17px; color: var(--grey); }
+.ring { width: 32px; height: 40px; display: grid; place-items: center; } .ring::before { content: ''; width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--grey); } .ring[aria-pressed=true]::before { background: var(--cream); border-color: var(--cream); }
+.stats .amount { grid-template-columns: 32px 1fr 44px 58px 44px; }
+.field { display: grid; grid-template-columns: 1fr 1.6fr; align-items: center; min-height: 44px; }
+.stat { display: grid; grid-template-columns: 1.6fr 1fr auto; gap: 12px; align-items: center; min-height: 44px; } .stat .text { font-size: 16px; }
+.picks { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 10px; } .picks .text { font-size: 17px; } .add { margin-top: 12px; } .add + .picks { margin-top: 0; }
+.t-edit { display: none; } [data-edit]:not([data-edit=''], [data-edit=items]) .t-edit { display: block; } [data-edit]:not([data-edit=''], [data-edit=items]) .right section:not(.t-edit) { display: none; }
+.amount { display: grid; grid-template-columns: 1fr 44px 58px 44px; align-items: center; min-height: 40px; }
+.amount .arrow { height: 40px; } .amount .arrow::before { width: 12px; height: 18px; }
+.panel input { font: inherit; width: 100%; color: inherit; background: none; border: 0; border-bottom: 2px solid var(--corner); padding: 2px 4px; border-radius: 0; } .panel input:focus { outline: 0; border-color: var(--orange); } .amount input { text-align: center; font-weight: bold; } .panel .amount input:not(:focus) { border-bottom: 3px solid var(--c, var(--corner)); }
+.feat { margin-bottom: 14px; } .colors { display: flex; align-items: center; gap: 4px; margin-top: 4px; } .colors .text { margin-left: auto; font-size: 17px; }
+.colors [data-a] { width: 32px; height: 32px; display: grid; place-items: center; } .colors [data-a]::before { content: ''; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--c); } .colors [aria-pressed=true]::before { background: var(--c); }
+.which { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; text-align: center; min-height: 56px; line-height: 1.15; margin-bottom: 8px; } .which .arrow { height: 44px; } .which .arrow::before { width: 12px; height: 18px; }
+.right .looks, .looks { grid-template-columns: repeat(3, 1fr); margin-bottom: 10px; } .looks canvas { width: 72px; height: 72px; } .looks [aria-pressed=true] { color: var(--orange); }
+.looks button { padding: 4px 0; border: 2px solid transparent; } .looks [aria-pressed=true] { border-color: var(--orange); }
+canvas, img { user-select: none; -webkit-user-select: none; -webkit-user-drag: none; }
+:is([data-splat], [data-back]):disabled { opacity: .4; pointer-events: none; }
+.panel > .text { display: block; margin-top: 8px; } .head { display: flex; align-items: end; border-bottom: 3px solid; margin-bottom: 12px; } .head h2 { flex: 1; border: 0; margin: 0; } .head .line { margin: 0; border: 0; color: var(--orange); font-weight: bold; } .head .line:hover { color: var(--cream); }
+
+@media (max-width: 1450px) { .pair { gap: 12px; } .pair button { font-size: 21px; } .pair .brief { font-size: 15px; } .now button { font-size: 13px !important; } .get { font-size: 25px; } }
+@media (min-width: 1081px) and (max-width: 1250px) { .pair button { font-size: 18px; white-space: nowrap; } .pair .brief { font-size: 14px; } }
+@media (min-width: 1081px) and (min-aspect-ratio: 1.15) { .left .poses { grid-template-columns: repeat(3, 1fr); } }
+
+/*Not enough space for both sides, so use tabs instead.*/
+@media (max-width: 1080px), (max-aspect-ratio: 1.15) {
+  :root { --high: min(47dvh, (100vw - 20px) * 1.4); }
+  h1 { font-size: 21px; top: 16px; left: 18px; }
+  [data-step=picture] #frame, [data-step=reading] #frame { top: 8px; translate: -50% 0; }
+  [data-step=reading] .middle { top: 8px; } [data-step=reading] h1 { display: none; } [data-step=reading] .words h2 { font-size: 19px; } [data-step=reading] .words { padding: 4px 8px; }
+  .options { position: fixed; inset: calc(var(--high) + 14px) 0 0; display: grid; grid-template: auto 1fr auto / minmax(0, 1fr); max-width: 720px; margin: auto; }
+  .tabs { display: flex; justify-content: space-between; gap: 6px; padding: 0 16px; border-bottom: 3px solid var(--edge); }
+  .tabs button { font-variant-caps: small-caps; font-size: 23px; line-height: 1; min-height: 48px; padding: 0 8px; border-bottom: 5px solid transparent; margin-bottom: -3px; } .tabs [aria-pressed=true] { color: var(--orange); border-color: var(--orange); }
+  .scroll { overflow-y: auto; padding: 14px 16px 18px; }
+  .side { display: contents; } .side::before, .side::after { display: none; } .side > * { max-width: none; }
+  .side section { display: none; }
+  [data-tab=pose] .t-pose, [data-tab=gear] .t-gear, [data-tab=show] .t-show, [data-tab=cloth] .t-cloth { display: block !important; }
+  .side section[hidden], [data-edit]:not([data-edit=''], [data-edit=items]) .side section:not(.t-edit) { display: none !important; }
+  .t-edit .alone { display: none; } #spots .arrow, .zero { display: none; }
+  .full:not([hidden]) { display: block; } .brief, .pair .full { display: none !important; }
+  .looks canvas { width: 46px; height: 46px; } .looks { gap: 4px !important; margin: 0; } .which { min-height: 48px; margin: 0; } .head { margin-bottom: 4px; }
+  .amount { min-height: 48px; grid-template-columns: 1fr 56px 64px 56px; } .stats .amount { grid-template-columns: 44px 1fr 52px 60px 52px; } .ring { width: 44px; height: 48px; } .stat, .field { min-height: 52px; } .amount .arrow, .which .arrow { height: 48px; } .colors [data-a] { width: 40px; height: 44px; } .text { min-height: 44px; } .rings .text { font-size: 19px; }
+  .t-pose ~ .t-pose { margin-top: 18px; } .t-cloth h2 { font-size: 22px; } .left .t-cloth { margin-bottom: 16px; } .alone { display: none; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); }
+  .side .items button { font-size: 17px; } .left .items, .right .items { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); }
+  .rings button { min-height: 48px; gap: 12px; font-size: 21px; }
+  .done { position: relative; width: auto; height: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 8px 18px max(12px, env(safe-area-inset-bottom)); border-top: 3px solid var(--edge); background: var(--ink); }
+  .get { font-size: 25px; min-height: 44px; order: 2; } .again { min-height: 48px; } .note { padding: 10px 18px 12px; }
+  .drop img { height: 30vh; }
+}
+@media (max-width: 800px) {
+  .saves { padding: 66px 0 10px; } .foot { top: 14px; bottom: auto; right: 14px; } .foot .line { margin: 0; } h1 { max-width: calc(100% - 100px); }
+  .line { min-height: 44px; } .words { padding: 12px 18px; }
+}
+/*Phones don't have a save folder*/
+.words.phone { display: none; }
+@media (max-width: 800px), (max-height: 500px), (pointer: coarse) { .desk { display: none !important; } .words.phone { display: grid; } .drop .phone { display: block; } }
+@media (min-height: 1250px) and (min-width: 2000px) { .side > *, .done > * { zoom: 1.35; } .left > * { --tall: 74dvh; } .done { height: 180px; } .right { bottom: 180px; } }
+@media (max-width: 385px) { .stats .amount { grid-template-columns: 38px 1fr 40px 46px 40px; } .ring { width: 38px; } .tabs { padding: 0 6px; gap: 0; } .tabs button { font-size: 20px; } .grid { grid-template-columns: repeat(3, 1fr) !important; } .get { font-size: 22px; } .again { font-size: 18px; } }
+/*Phone on its side*/
+@media (max-width: 1080px) and (min-aspect-ratio: 1.15) {
+  :root { --high: min(100dvh - 16px, 56vw); }
+  [data-step=picture] #frame, [data-step=reading] #frame { left: 8px; top: 50%; translate: 0 -50%; }
+  [data-step=reading] .middle { top: calc(50dvh - var(--high) / 2); right: auto; left: 8px; width: calc(var(--high) * 5 / 7); }
+  .options { inset: 0 0 0 calc(var(--high) * 5 / 7 + 20px); max-width: none; }
+}
+@media (max-height: 500px) { .drop img { height: 40vh; } .words { max-width: 40em; gap: 6px; } .words h2 { font-size: 24px; } }
+</style>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="frame"><canvas id="shown" data-on="picture" role="img" data-aloud="aloud.picture"></canvas><div id="spots" data-on="picture"></div></div>
+<h1 class="caps" data-on="start find saves reading error" data-say="page.title"></h1>
+
+<div class="middle" data-on="start">
+  <button class="drop" data-act="file"><img class="on-dark" src="art/salute_line.webp" alt=""><img class="on-light" src="art/salute_line_light.webp" alt=""><strong><span class="desk" data-say="start.drop"></span><span class="phone" data-say="start.phone"></span></strong><span class="desk" data-say="start.click"></span></button>
+  <button class="line" data-act="find" data-say="start.find"></button>
+</div>
+
+<div class="middle" data-on="find">
+  <div class="words desk">
+    <h2 data-say="find.title"></h2>
+    <p data-say="find.how"></p>
+    <button class="line" data-act="folder" data-say="find.open"></button>
+    <code data-text="folder"></code>
+    <small data-say="find.private"></small>
+    <small data-text="deck"></small>
+    <button class="line" data-act="start" data-say="back"></button>
+  </div>
+  <div class="words phone">
+    <h2 data-say="find.phone.title"></h2>
+    <p data-say="find.phone.how" data-link="https://store.steampowered.com/account/remotestorage"></p>
+    <button class="line" data-act="file" data-say="find.phone.choose"></button>
+    <button class="line" data-act="start" data-say="back"></button>
+  </div>
+</div>
+
+<div class="saves" data-on="saves"><img id="shot" alt=""><div id="rows"></div><button id="load" data-say="saves.load"></button></div>
+<div class="foot" data-on="saves"><button class="line" data-act="start" data-say="back"></button></div>
+
+<div class="middle" data-on="reading" aria-live="polite"><div class="words"><h2 data-say="reading"></h2></div></div>
+
+<div class="middle" data-on="error" role="alert"><div class="words">
+  <h2 data-text="error"></h2><p data-text="file"></p>
+  <button class="line" data-act="file" data-say="error.other"></button>
+  <button class="line" data-act="find" data-say="start.find"></button>
+</div></div>
+
+<main class="options" data-on="picture">
+  <div class="tabs"><button data-act="tab" data-tab="pose" data-say="tab.pose"></button><button data-act="tab" data-tab="gear" data-say="tab.gear"></button><button data-act="tab" data-tab="show" data-say="tab.show"></button><button data-act="tab" data-tab="cloth" data-say="tab.cloth"></button></div>
+  <div class="scroll">
+    <div class="side left">
+      <section class="t-pose"><h2 class="alone" data-say="head.pose"></h2><div class="grid poses" data-list="poses"></div></section>
+      <section class="t-cloth"><h2 data-say="head.style"></h2><div class="grid styles" data-list="style"></div></section>
+    </div>
+    <div class="side right">
+      <section class="t-edit"><div data-list="edit"></div></section>
+      <section class="t-gear"><div data-list="items"></div></section>
+      <section class="t-cloth"><h2 data-say="head.cloth"></h2><div class="grid cloths" data-list="cloth"></div></section>
+      <section class="t-show"><h2 class="alone" data-say="head.show"></h2><div class="rings" data-list="show"></div></section>
+    </div>
+  </div>
+  <div class="done"><p class="note" role="status" data-text="note"></p><button class="get" data-act="download" data-text="download"></button><button class="again" data-act="back" data-say="another"></button></div>
+</main>
+
+<script src="texts.js"></script><script src="save.js"></script><script src="cleric.js"></script><script src="tree.js"></script><script src="picture.js"></script><script src="app.js"></script><script src="edit.js"></script>
+<script>
+const sky = document.getElementById('sky'), frame = document.getElementById('frame'), shot = document.getElementById('shot'), rows = document.getElementById('rows');
+let quests, listed, picked, moving;
+const treeNow = () => { const { cloth, light } = CLOTHS[EPG.look.cloth]; return pictureTree(quests, cloth, light); };
+
+//The dots are in a ring around the text before theres a picture
+function ring() {
+  const w = innerWidth, h = innerHeight;
+  const tall = Math.max(1, Math.min(1.75, h / w * .9)), tree = treeNow();
+  tree.quests = openMiddle(quests, 120, .66).quests.map((q, i) => ({ ...tree.quests[i], x: q.x, y: q.y * tall }));
+  return { x: w / 2, y: h / 2, scale: Math.min(w, h) / 730, tree };
+}
+
+//Where the quests are in the picture
+function inPicture() {
+  const box = frame.getBoundingClientRect(), k = box.height / PICTURE.height;
+  return { x: box.left + PICTURE.x * k, y: box.top + pictureText(sky.getContext('2d'), EPG.look, treeNow()).y * k, scale: PICTURE.scale * k, tree: treeNow() };
+}
+
+function between(a, b, t) {
+  const m = (p, q) => p + (q - p) * t;
+  return { x: m(a.x, b.x), y: m(a.y, b.y), scale: m(a.scale, b.scale), tree: { ...b.tree, quests: b.tree.quests.map((q, i) => ({ ...q, x: m(a.tree.quests[i].x, q.x), y: m(a.tree.quests[i].y, q.y) })) } };
+}
+const spot = (p, q) => [p.x + q.x * p.scale, p.y - q.y * p.scale];
+
+//Skip the dots that are behind text
+function free(states, p) {
+  const boxes = [...document.querySelectorAll('h1, .middle:not([hidden]) > *')].map(b => b.getBoundingClientRect());
+  return states.filter((s, i) => { const [x, y] = spot(p, p.tree.quests[i]); return !boxes.some(b => x > b.left - 14 && x < b.right + 14 && y > b.top - 14 && y < b.bottom + 14); });
+}
+
+function drawSky(states, p = ring()) {
+  const ratio = devicePixelRatio, g = sky.getContext('2d');
+  sky.width = innerWidth * ratio;
+  sky.height = innerHeight * ratio;
+  g.scale(ratio, ratio);
+  drawTree(g, states, p.tree, { x: p.x, y: p.y, scale: p.scale, icons: EPG.icons ?? {} });
+}
+const asleep = () => questStates({}, { ...treeNow(), alwaysUnlocked: [] });
+
+//While it's loading, move the dots and light up the quests.
+function wake() {
+  const all = questStates(EPG.raw, treeNow()), off = asleep(), order = quests.quests.map((q, i) => [Math.hypot(q.x, q.y), i]).sort((a, b) => a[0] - b[0]).map(x => x[1]), t0 = performance.now(), from = ring(), to = inPicture();
+  const step = () => {
+    if (EPG.step !== 'reading') return;
+    const t = performance.now() - t0, go = Math.min(1, t / 500), n = Math.max(0, t - 450) / 1050 * order.length, on = new Set(order.slice(0, n));
+    drawSky(all.map((s, i) => on.has(i) ? s : off[i]), between(from, to, go * go * (3 - 2 * go)));
+    if (n < order.length) moving = requestAnimationFrame(step);
+  };
+  cancelAnimationFrame(moving);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) drawSky(all, to); else step();
+}
+
+//Same as SaveBox.cs. Click to pick, double click to open.
+function listSaves() {
+  if (listed === EPG.saves) return;
+  listed = EPG.saves;
+  rows.replaceChildren(...listed.map(s => {
+    const b = document.createElement('button');
+    b.append(Object.assign(document.createElement('span'), { textContent: s.name }), Object.assign(document.createElement('time'), { textContent: s.date }));
+    b.onmouseenter = () => showShot(s);
+    b.onfocus = () => pickSave(s);
+    //Enter doesn't count as a click
+    b.onclick = e => { if (e.detail) pickSave(s); else EPG.open(s.file); };
+    b.ondblclick = () => EPG.open(s.file);
+    return b;
+  }));
+  pickSave(listed[0]);
+  rows.scrollTop = 0;
+}
+function pickSave(s) {
+  picked = s;
+  listed.forEach((x, i) => rows.children[i].setAttribute('aria-pressed', x === s));
+  showShot(s);
+}
+function showShot(s) {
+  if (s.shot) shot.src = s.url ??= URL.createObjectURL(s.shot); else shot.removeAttribute('src');
+}
+//Works without a screenshot too
+shot.onerror = () => shot.removeAttribute('src');
+rows.onmouseleave = () => showShot(picked);
+rows.onkeydown = e => {
+  const next = { ArrowDown: 'nextSibling', ArrowUp: 'previousSibling' }[e.key];
+  if (next) { e.preventDefault(); document.activeElement[next]?.focus(); }
+};
+document.getElementById('load').onclick = () => EPG.open(picked.file);
+
+EPG.on((e, before) => {
+  if (!quests) return;
+  if (e.step === 'saves') listSaves();
+  sky.hidden = e.step === 'picture' || e.step === 'saves';
+  if (e.step === 'reading') { if (e.save && !e.waking) { e.waking = true; wake(); } else if (before !== 'reading') { e.waking = false; drawSky(asleep()); } }
+  else if (!sky.hidden) { const p = ring(); drawSky(free(asleep(), p), p); }
+});
+textsReady.catch(e => {
+  document.body.textContent = "Something didn't load. Reload the page.";
+  document.documentElement.dataset.ready = '';
+  throw e;
+}).then(() => {
+  sayPage();
+  startPage({ readingTime: 1900 });
+  document.documentElement.dataset.ready = '';
+  return loadQuests();
+}).then(q => { quests = EPG.quests = q; EPG.refresh(); });
+</script>
+</html>

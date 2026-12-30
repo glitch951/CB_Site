@@ -1,0 +1,7 @@
+#Press links for christofferbodegard.com, one per line.
+#If it cant find the date, then add it after the link:
+#  https://example.com/some-interview  2025-03-18
+#
+#Lines with # are skipped. Same with links to x, bsky and discord. Youtube is fine.
+
+#Paste the links below

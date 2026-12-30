@@ -1,0 +1,30 @@
+Write the text after the colon, then save and push.
+If you want another picture, put it in the images folder and add the name after a | like this:
+
+    example: Some text here. | sword.png
+
+Empty ones use anything else. No picture means the thumbs up.
+
+anything else: There's nothing here. | thumbs-up.webp
+
+ear: It's pretty quiet.
+eat: I'm not that hungry.
+ebb: Bit redundant.
+eel: Slithery.
+egg: Not funny. Didn't laugh.
+ego: Oh boy.
+eke: I don't know what that means.
+elf: Ew! Idon'tlikeem!
+elk: Moose superior.
+elm: Video game reference!
+emo: SNEEEEELL
+emu: Billions must die.
+end: Hopefully not too soon.
+eon: How long it will take to make the next game.
+era: What a ruleset.
+erg: Not my kind of thing.
+erp: Sickos.
+err: All the time.
+eve: Chrismas?
+ewe: Bä.
+eye: I see you.

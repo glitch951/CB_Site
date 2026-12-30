@@ -1,0 +1,4 @@
+@font-face { font-family: Averia; src: url(/averia-bold.woff); }
+body { margin: 0; box-sizing: border-box; min-height: 100vh; min-height: 100dvh; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vh; background: #020E16; color: #DAE5CF; font-family: Averia, Georgia, serif; text-align: center; }
+img { max-width: min(100%, 560px); max-height: 60vh; }
+p { margin: 0; max-width: 24em; font-size: clamp(1.4rem, 3.4vh, 2rem); line-height: 1.35; text-wrap: balance; overflow-wrap: anywhere; }

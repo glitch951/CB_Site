@@ -1,0 +1,2458 @@
+{
+ "units": "middle of the tree is 0, y is up",
+ "bounds": {
+  "minX": -335.4,
+  "maxX": 318.4,
+  "minY": -317.7,
+  "maxY": 350.5
+ },
+ "background": {
+  "shape": "circle",
+  "diameter": 776.562,
+  "color": "#000B13"
+ },
+ "colors": {
+  "default": "#DAE5CF",
+  "grey": "#959595",
+  "lineGrey": "#333333",
+  "abilities": {
+   "str": "#C13B51",
+   "dex": "#B9C03B",
+   "con": "#8C5D28",
+   "int": "#415AA5",
+   "wis": "#3F893D",
+   "cha": "#974594"
+  }
+ },
+ "alwaysUnlocked": [
+  "Q_TeaShop"
+ ],
+ "readyAnimation": [
+  {
+   "t": 0.0,
+   "color": "#EE393E"
+  },
+  {
+   "t": 0.167,
+   "color": "#E3EE39"
+  },
+  {
+   "t": 0.333,
+   "color": "#AB8539"
+  },
+  {
+   "t": 0.5,
+   "color": "#4B59E0"
+  },
+  {
+   "t": 0.667,
+   "color": "#60EC78"
+  },
+  {
+   "t": 0.833,
+   "color": "#CF49E7"
+  },
+  {
+   "t": 1.0,
+   "color": "#EE393E"
+  }
+ ],
+ "slot": {
+  "blocker": {
+   "dx": 0.0,
+   "dy": 0.0,
+   "w": 88.0,
+   "h": 88.0,
+   "color": "#000B13"
+  },
+  "locked": {
+   "dx": 0.0,
+   "dy": 0.0,
+   "w": 20.0,
+   "h": 20.0,
+   "color": "#DAE5CF"
+  },
+  "splatMask": {
+   "dx": 0.0,
+   "dy": 0.0,
+   "w": 89.0,
+   "h": 89.0
+  },
+  "splats": {
+   "str": {
+    "dx": 14.8,
+    "dy": -10.4,
+    "w": 116.12,
+    "h": 116.12,
+    "file": "STRSPL_2.png",
+    "color": "#411520"
+   },
+   "dex": {
+    "dx": 0.1,
+    "dy": 5.8,
+    "w": 112.121,
+    "h": 112.121,
+    "file": "DEXSPL.png",
+    "color": "#3E431A"
+   },
+   "con": {
+    "dx": 4.4,
+    "dy": -3.5,
+    "w": 112.121,
+    "h": 112.121,
+    "file": "CONSPL.png",
+    "color": "#2D1F16"
+   },
+   "int": {
+    "dx": 6.7,
+    "dy": -3.1,
+    "w": 116.12,
+    "h": 116.12,
+    "file": "INTSPL_2.png",
+    "color": "#101E3B"
+   },
+   "wis": {
+    "dx": -4.7,
+    "dy": -3.0,
+    "w": 112.121,
+    "h": 112.121,
+    "file": "WISSPL.png",
+    "color": "#0F2F1A"
+   },
+   "cha": {
+    "dx": -1.5,
+    "dy": -10.1,
+    "w": 124.579,
+    "h": 124.579,
+    "file": "CHASPL_2.png",
+    "color": "#311835"
+   }
+  },
+  "ring": {
+   "dx": 0.0,
+   "dy": 0.0,
+   "w": 124.579,
+   "h": 124.579,
+   "file": "circleHole.png",
+   "alpha": 0
+  },
+  "cooldown": {
+   "dx": 34.12,
+   "dy": -28.62,
+   "w": 20.0,
+   "h": 20.0,
+   "file": "hourglass.png",
+   "color": "#DAE5CF"
+  },
+  "sway": {
+   "resolution": 5,
+   "swaySpeed": 0.1,
+   "swayFrequency": 1,
+   "swayStrength": 15,
+   "shimmerSpeed": 0.5,
+   "shimmerFrequency": 2,
+   "shimmerStrength": 2
+  }
+ },
+ "quests": [
+  {
+   "id": "Q_Finish",
+   "title": "Finish the Quest",
+   "titleKey": "Quest_11_1",
+   "object": "Finish the Quest",
+   "x": 0.0,
+   "y": 332.9,
+   "scale": 0.4,
+   "icon": {
+    "file": "Finish_Up_The_Quest.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Finish",
+   "finish": [
+    "QP3_Finish"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Gate"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Divination",
+   "title": "Strings of Divination",
+   "titleKey": "Quest_10_1",
+   "object": "Strings of Divination",
+   "x": -97.4,
+   "y": 276.5,
+   "scale": 0.4,
+   "icon": {
+    "file": "Strings_Of_Divination.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Divination",
+   "finish": [
+    "QP4_Divination"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Hag"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Safe",
+   "title": "Safe & Secure",
+   "titleKey": "Quest_9_1",
+   "object": "Safe & Secure",
+   "x": -150.0,
+   "y": 200.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Safe_And_Secure.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Safe",
+   "finish": [
+    "QP3_Safe"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Feathers"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Hag",
+   "title": "A Freelance Hag",
+   "titleKey": "Quest_8_1",
+   "object": "A Freelance Hag",
+   "x": 0.0,
+   "y": 240.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "A_Freelance_Hag.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Hag",
+   "finish": [
+    "QP8_Hag"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Feathers",
+    "Q_Elf"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Elf",
+   "title": "Elven Connection",
+   "titleKey": "Quest_7_1",
+   "object": "Elven Connection",
+   "x": 50.0,
+   "y": 180.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "Elven_Connection.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Elf",
+   "finish": [
+    "QP8_Elf"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_FRAGILE",
+     "name": "Fragile Immortality",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_DREAM",
+     "name": "Imperial Dream",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_LIE",
+     "name": "Beautiful Lie",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [
+    "Q_TeaShop"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Gate",
+   "title": "Gate of Jor",
+   "titleKey": "Quest_6_1",
+   "object": "Gate of Jor",
+   "x": 84.9,
+   "y": 281.9,
+   "scale": 0.4,
+   "icon": {
+    "file": "Gate_Of_Jor.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Gate",
+   "finish": [
+    "QP4_Gate",
+    "QP6_Gate",
+    "QP8_Gate"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_BELLY",
+     "name": "Dark Belly of the Soul",
+     "ability": "con",
+     "color": "#8C5D28"
+    },
+    {
+     "var": "FEAT_HJARTA",
+     "name": "Hjârtat Mitt",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_MAN",
+     "name": "A Good Man",
+     "ability": "str",
+     "color": "#C13B51"
+    }
+   ],
+   "lineTargets": [
+    "Q_Witness"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Witness",
+   "title": "The Star Witness",
+   "titleKey": "Quest_5_1",
+   "object": "Star Witness",
+   "x": 150.0,
+   "y": 200.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "The_Star_Witness.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Witness",
+   "finish": [
+    "QP9_Witness"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_LUCK",
+     "name": "Luck of the Fool",
+     "ability": "cha",
+     "color": "#974594"
+    },
+    {
+     "var": "FEAT_MUSH",
+     "name": "Dungeoneering Reflexes",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_PROF",
+     "name": "Professional Cleric",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_BALANCE",
+     "name": "Curved, Yet Balanced Bell",
+     "ability": "int",
+     "color": "#415AA5"
+    }
+   ],
+   "lineTargets": [
+    "Q_TeaShop"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Feathers",
+   "title": "Ruffled Feathers",
+   "titleKey": "Quest_4_1",
+   "object": "Ruffled Feathers",
+   "x": -50.0,
+   "y": 180.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "Ruffled_Feathers.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Feathers",
+   "finish": [
+    "QP6_Feathers",
+    "QP7_Feathers"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_PARANOIA",
+     "name": "Infectious Paranoia",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_SURVIVAL",
+     "name": "Survival of the Fittest",
+     "ability": "con",
+     "color": "#8C5D28"
+    },
+    {
+     "var": "FEAT_EYE",
+     "name": "Reading the Room",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [
+    "Q_TeaShop"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Valkyrie",
+   "title": "Valkyrie",
+   "titleKey": "Quest_22_1",
+   "object": "Valkyrie",
+   "x": -150.4,
+   "y": 129.5,
+   "scale": 0.4,
+   "icon": {
+    "file": "Valkyrie.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Valkyrie",
+   "finish": [
+    "QP5_Valkyrie"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Coinlord"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Coinlord",
+   "title": "Coinlord's Meet",
+   "titleKey": "Quest_3_1",
+   "object": "Coinlord's Meet",
+   "x": -80.0,
+   "y": 100.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Coinlord_s_Meet.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Coinlord",
+   "finish": [
+    "QP4_Coinlord",
+    "QP5_Coinlord",
+    "QP6_Coinlord",
+    "QP7_Coinlord"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_TeaShop"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_FlowerCrown",
+   "title": "Essence of Inflorescence",
+   "titleKey": "Quest_41_1",
+   "object": "Essence of Inflorescence",
+   "x": 150.4,
+   "y": 129.5,
+   "scale": 0.4,
+   "icon": {
+    "file": "Essence_Of_Inflorescence.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_FlowerCrown",
+   "finish": [
+    "QP4_FlowerCrown",
+    "QP5_FlowerCrown"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Dragon"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Dragon",
+   "title": "Dragon of Tolstad",
+   "titleKey": "Quest_2_1",
+   "object": "Dragon of Tolstad",
+   "x": 80.0,
+   "y": 100.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Dragon_Of_Tolstad.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 30.0,
+    "h": 30.0
+   },
+   "unlock": "Q_Dragon",
+   "finish": [
+    "QP3_Dragon"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_TeaShop"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_TeaShop",
+   "title": "The Tea Shop that Blew Up",
+   "titleKey": "Quest_1_1",
+   "object": "The Tea Shop that Blew Up",
+   "x": 0.0,
+   "y": 70.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "The_Tea_Shop_That_Blew_Up.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_TeaShop",
+   "finish": [
+    "QP12_TeaShop"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_LONE",
+     "name": "Lone Cleric",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_MEMORIZER",
+     "name": "Master Memorizer",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_COMPANY",
+     "name": "Friendly Company",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [],
+   "lineEnd": [
+    0.0,
+    0.8
+   ],
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Deal",
+   "title": "Hammer & Zeal",
+   "titleKey": "Quest_25_1",
+   "object": "Hammer & Zeal",
+   "x": 202.2,
+   "y": -252.4,
+   "scale": 0.4,
+   "icon": {
+    "file": "Hammer_And_Zeal.png",
+    "dx": 2.28,
+    "dy": 1.24,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Deal",
+   "finish": [
+    "QP4_Deal",
+    "QP5_Deal"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Resistance",
+    "Q_Press"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Line",
+   "title": "Golden Line",
+   "titleKey": "Quest_24_1",
+   "object": "Golden Line",
+   "x": 300.8,
+   "y": -139.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Golden_Line.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 30.0,
+    "h": 30.0
+   },
+   "unlock": "Q_Line",
+   "finish": [
+    "QP6_Line"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Sea",
+    "Q_Press"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Paladin",
+   "title": "A Missing Paladin",
+   "titleKey": "Quest_23_1",
+   "object": "A Missing Paladin",
+   "x": 52.2,
+   "y": -126.6,
+   "scale": 0.4,
+   "icon": {
+    "file": "A_Missing_Paladin.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 30.0,
+    "h": 30.0
+   },
+   "unlock": "Q_Paladin",
+   "finish": [
+    "QP3_Paladin",
+    "QP4_Paladin"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Dem"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Milkurious",
+   "title": "Milkurious",
+   "titleKey": "Quest_21_1",
+   "object": "Milkurious",
+   "x": 162.6,
+   "y": -17.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Milkurious.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Milkurious",
+   "finish": [
+    "QP4_Milkurious",
+    "QP5_Milkurious",
+    "QP6_Milkurious"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Dem"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Sea",
+   "title": "Capital Dominion",
+   "titleKey": "Quest_19_1",
+   "object": "Capital Dominion",
+   "x": 275.0,
+   "y": -70.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "Capital_Dominion.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Sea",
+   "finish": [
+    "QP10_Sea",
+    "QP11_Sea",
+    "QP12_Sea"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_FORCE",
+     "name": "Unstoppable Force",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_HAND",
+     "name": "Invisible Hand",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_OBJECT",
+     "name": "Immovable Object",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [
+    "Q_Conflict"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Resistance",
+   "title": "Norvikian Resistance",
+   "titleKey": "Quest_18_1",
+   "object": "Norvikian Resistance",
+   "x": 117.3,
+   "y": -240.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "Novikian_Resistance.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Resistance",
+   "finish": [
+    "QP5_Resistance",
+    "QP6_Resistance",
+    "QP7_Resistance"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_DEFEND",
+     "name": "Defend the City",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_TRUE",
+     "name": "True Norvikian",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_MIGHT",
+     "name": "Leviathan Apparatus",
+     "ability": "con",
+     "color": "#8C5D28"
+    }
+   ],
+   "lineTargets": [
+    "Q_Youth"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Press",
+   "title": "Copper Press Fever",
+   "titleKey": "Quest_17_1",
+   "object": "Copper Press Fever",
+   "x": 230.0,
+   "y": -170.0,
+   "scale": 0.5,
+   "icon": {
+    "file": "Copper_Press_Fever.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Press",
+   "finish": [
+    "QP9_Press",
+    "QP10_Press"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_PRINT",
+     "name": "Mass Media Propaganda",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_UNITY",
+     "name": "Human-Dwarf Unity",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_ENDURE",
+     "name": "Azgalian Endurance",
+     "ability": "con",
+     "color": "#8C5D28"
+    }
+   ],
+   "lineTargets": [
+    "Q_Conflict",
+    "Q_Youth"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Youth",
+   "title": "Young & Dumb",
+   "titleKey": "Quest_16_1",
+   "object": "Young & Dumb",
+   "x": 122.7,
+   "y": -140.4,
+   "scale": 0.5,
+   "icon": {
+    "file": "Young_And_Dumb.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Youth",
+   "finish": [
+    "QP7_Youth"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_FEMI",
+     "name": "Lady Fair",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_MASC",
+     "name": "Future Patriarch",
+     "ability": "str",
+     "color": "#C13B51"
+    }
+   ],
+   "lineTargets": [
+    "Q_Dem"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Conflict",
+   "title": "Circle Square Conflict",
+   "titleKey": "Quest_15_1",
+   "object": "Circle Square Conflict",
+   "x": 177.7,
+   "y": -75.4,
+   "scale": 0.5,
+   "icon": {
+    "file": "Circle_Square_Conflict.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Conflict",
+   "finish": [
+    "QP7_Conflict"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_MONEY",
+     "name": "Money Talks",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_SPIRIT",
+     "name": "Azgalian Spirit",
+     "ability": "wis",
+     "color": "#3F893D"
+    }
+   ],
+   "lineTargets": [
+    "Q_Dem"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Election",
+   "title": "Election Week",
+   "titleKey": "Quest_14_1",
+   "object": "Election Week",
+   "x": 173.6,
+   "y": 45.4,
+   "scale": 0.5,
+   "icon": {
+    "file": "Election_Week.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Election",
+   "finish": [
+    "NATIONALIST_COMPLETE",
+    "FREESTRIDER_COMPLETE",
+    "AZGALIST_COMPLETE",
+    "APOLITICAL_COMPLETE",
+    "ARCANIST_COMPLETE",
+    "AGRARIAN_COMPLETE"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_NAT",
+     "name": "Nationalist",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_FRE",
+     "name": "Freestrider",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_AZG",
+     "name": "Azgalist",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_ARC",
+     "name": "Arcanist",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_AGR",
+     "name": "Agrarian",
+     "ability": "con",
+     "color": "#8C5D28"
+    },
+    {
+     "var": "FEAT_APO",
+     "name": "Apolitical",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [
+    "Q_Dem"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Dem",
+   "title": "Democratization",
+   "titleKey": "Quest_45_1",
+   "object": "Democratization",
+   "x": 70.0,
+   "y": -42.9,
+   "scale": 0.5,
+   "icon": {
+    "file": "Demo.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Dem",
+   "finish": [
+    "DEM_COMPLETE"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_DEM",
+     "name": "Democratic Herald",
+     "ability": "dex",
+     "color": "#B9C03B"
+    }
+   ],
+   "lineTargets": [],
+   "lineEnd": [
+    -0.11,
+    0.07
+   ],
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Riddle",
+   "title": "An Easy Riddle",
+   "titleKey": "Quest_43_1",
+   "object": "An Easy Riddle",
+   "x": -179.4,
+   "y": -222.2,
+   "scale": 0.5,
+   "icon": {
+    "file": "An_Easy_Riddle.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Riddle",
+   "finish": [
+    "QP5_Riddle"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_LEYLINE",
+     "name": "Leyline Hook",
+     "ability": "cha",
+     "color": "#974594"
+    },
+    {
+     "var": "FEAT_MILL",
+     "name": "Millennia Guardian",
+     "ability": "con",
+     "color": "#8C5D28"
+    },
+    {
+     "var": "FEAT_TINGLE",
+     "name": "Positive Tingle",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_SCRIBBLE",
+     "name": "Scribble the Margins",
+     "ability": "int",
+     "color": "#415AA5"
+    }
+   ],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Pieces",
+   "title": "Three Hundred Pieces",
+   "titleKey": "Quest_42_1",
+   "object": "Three Hundred Pieces",
+   "x": -269.3,
+   "y": -151.6,
+   "scale": 0.4,
+   "icon": {
+    "file": "Three_Hundred_Pieces.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Pieces",
+   "finish": [
+    "QP3_Pieces",
+    "QP4_Pieces"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Agenda",
+   "title": "Philogynistic Agenda",
+   "titleKey": "Quest_40_1",
+   "object": "Philogynistic Agenda",
+   "x": -37.9,
+   "y": -127.8,
+   "scale": 0.4,
+   "icon": {
+    "file": "Philogynistic_Agenda.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Agenda",
+   "finish": [
+    "QP3_Agenda",
+    "QP4_Agenda",
+    "QP6_Agenda"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Mine",
+   "title": "Lost Mines of Toul'Amon",
+   "titleKey": "Quest_39_1",
+   "object": "Lost Mines of Toulin'catl",
+   "x": -166.4,
+   "y": -32.8,
+   "scale": 0.4,
+   "icon": {
+    "file": "Lost_Mines_Of_Toulamon.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Mine",
+   "finish": [
+    "QP4_Mine"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Crypt",
+   "title": "Crypt Keeper",
+   "titleKey": "Quest_38_1",
+   "object": "Crypt Creeper",
+   "x": -22.7,
+   "y": -300.1,
+   "scale": 0.4,
+   "icon": {
+    "file": "Crypt_Keeper.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 29.6,
+    "h": 29.6
+   },
+   "unlock": "Q_Crypt",
+   "finish": [
+    "QP3_Crypt"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Lichhouse"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Primal",
+   "title": "Primal Kin",
+   "titleKey": "Quest_36_1",
+   "object": "Primal Kin",
+   "x": -232.2,
+   "y": -76.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Primal_Kin.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 29.6,
+    "h": 29.6
+   },
+   "unlock": "Q_Primal",
+   "finish": [
+    "QP3_Primal",
+    "QP5_Primal"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Class"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Folio",
+   "title": "Phoenix Folio",
+   "titleKey": "Quest_35_1",
+   "object": "Phoenix Folio",
+   "x": -317.8,
+   "y": -79.0,
+   "scale": 0.4,
+   "icon": {
+    "file": "Phoenix_Folio 3.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Folio",
+   "finish": [
+    "QP4_Folio"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Class"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Mind",
+   "title": "The Lost 6th Edition",
+   "titleKey": "Quest_44_1",
+   "object": "6th Edition",
+   "x": -159.6,
+   "y": -136.2,
+   "scale": 0.4,
+   "icon": {
+    "file": "Phoenix_Folio.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Mind",
+   "finish": [
+    "QP3_Mind",
+    "QP4_Mind"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Class",
+   "title": "Class Conflict",
+   "titleKey": "Quest_34_1",
+   "object": "Class Conflict",
+   "x": -175.8,
+   "y": 47.9,
+   "scale": 0.5,
+   "icon": {
+    "file": "Class_Conflict 2.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Class",
+   "finish": [
+    "CLERIC_COMPLETE",
+    "ROGUE_COMPLETE",
+    "WIZARD_COMPLETE",
+    "BARB_COMPLETE",
+    "BARD_COMPLETE",
+    "DRUID_COMPLETE"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_CLERIC",
+     "name": "The Cleric",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_ROGUE",
+     "name": "Dick-Ass Rogue",
+     "ability": "dex",
+     "color": "#B9C03B"
+    },
+    {
+     "var": "FEAT_WIZARD",
+     "name": "God-Emperor Wizard",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_BARB",
+     "name": "Askanii Barbarian",
+     "ability": "con",
+     "color": "#8C5D28"
+    },
+    {
+     "var": "FEAT_BARD",
+     "name": "Lore-Seeking Bard",
+     "ability": "cha",
+     "color": "#974594"
+    },
+    {
+     "var": "FEAT_DRUID",
+     "name": "Friendly Local Druid",
+     "ability": "wis",
+     "color": "#3F893D"
+    }
+   ],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Cult",
+   "title": "Cult Hit",
+   "titleKey": "Quest_33_1",
+   "object": "Cult Hit",
+   "x": -114.5,
+   "y": -282.6,
+   "scale": 0.4,
+   "icon": {
+    "file": "Cult_Hit.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 34.664,
+    "h": 34.72
+   },
+   "unlock": "Q_Cult",
+   "finish": [
+    "QP6_Cult"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Lichhouse"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_River",
+   "title": "River Take Ye",
+   "titleKey": "Quest_31_1",
+   "object": "River Take Ye",
+   "x": -4.8,
+   "y": -216.1,
+   "scale": 0.4,
+   "icon": {
+    "file": "River_Take_Ye.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 32.0,
+    "h": 32.0
+   },
+   "mask": {
+    "shape": "circle",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 30.0,
+    "h": 30.0
+   },
+   "unlock": "Q_River",
+   "finish": [
+    "QP6_River",
+    "QP7_River"
+   ],
+   "feats": [],
+   "lineTargets": [
+    "Q_Lichhouse"
+   ],
+   "lineEnd": null,
+   "lineWidth": 0.8,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Lichhouse",
+   "title": "Lichhouse Blues",
+   "titleKey": "Quest_32_1",
+   "object": "Lichhouse Blues",
+   "x": -89.7,
+   "y": -180.1,
+   "scale": 0.5,
+   "icon": {
+    "file": "Lichhouse_Blues.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Lichhouse",
+   "finish": [
+    "QP9_Lichhouse"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_LICH",
+     "name": "Almost Lichdom",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_NEURO",
+     "name": "Esoteric Neuroticism",
+     "ability": "wis",
+     "color": "#3F893D"
+    },
+    {
+     "var": "FEAT_BLOOD",
+     "name": "Blood Magic",
+     "ability": "con",
+     "color": "#8C5D28"
+    }
+   ],
+   "lineTargets": [
+    "Q_Ebb"
+   ],
+   "lineEnd": null,
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  },
+  {
+   "id": "Q_Ebb",
+   "title": "Esoteric Ebb",
+   "titleKey": "Quest_30_1",
+   "object": "Esoteric Ebb",
+   "x": -70.0,
+   "y": -42.9,
+   "scale": 0.5,
+   "icon": {
+    "file": "Esoteric_Ebb.png",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 40.0,
+    "h": 40.0
+   },
+   "mask": {
+    "shape": "rect",
+    "dx": 0.0,
+    "dy": 0.0,
+    "w": 43.33,
+    "h": 43.4
+   },
+   "unlock": "Q_Ebb",
+   "finish": [
+    "QP7_Ebb"
+   ],
+   "feats": [
+    {
+     "var": "FEAT_VOICE",
+     "name": "Voice of God",
+     "ability": "str",
+     "color": "#C13B51"
+    },
+    {
+     "var": "FEAT_STRING",
+     "name": "Stringmaster",
+     "ability": "int",
+     "color": "#415AA5"
+    },
+    {
+     "var": "FEAT_PATRON",
+     "name": "Communing Patron",
+     "ability": "cha",
+     "color": "#974594"
+    }
+   ],
+   "lineTargets": [],
+   "lineEnd": [
+    0.0,
+    -0.4
+   ],
+   "lineWidth": 1.0,
+   "lineColor": "#DAE5CF"
+  }
+ ],
+ "staples": [
+  {
+   "var": "NATIONALIST",
+   "x": 220.738,
+   "y": 97.456,
+   "angle": -60.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#C13B51",
+   "trackColor": "#421520",
+   "emptyTrackColor": "#110C15",
+   "emptyFillColor": "#411520",
+   "fill": {
+    "x": 220.728,
+    "y": 97.459,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 276.531,
+    "y": 130.989,
+    "angle": 30.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Nationalist",
+    "color": "#C13B51"
+   },
+   "number": {
+    "x": 227.23,
+    "y": 102.502,
+    "angle": 30.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#C13B51"
+   }
+  },
+  {
+   "var": "FREESTRIDER",
+   "x": 228.41,
+   "y": 82.821,
+   "angle": -65.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#B9C03B",
+   "trackColor": "#3F431A",
+   "emptyTrackColor": "#0F1714",
+   "emptyFillColor": "#3E431A",
+   "fill": {
+    "x": 228.411,
+    "y": 82.821,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 286.913,
+    "y": 111.364,
+    "angle": 25.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Freestrider",
+    "color": "#B9C03B"
+   },
+   "number": {
+    "x": 235.31,
+    "y": 87.285,
+    "angle": 25.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#B9C03B"
+   }
+  },
+  {
+   "var": "AZGALIST",
+   "x": 234.9,
+   "y": 67.593,
+   "angle": -70.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#3F893D",
+   "trackColor": "#102F1A",
+   "emptyTrackColor": "#021214",
+   "emptyFillColor": "#0F2F1A",
+   "fill": {
+    "x": 234.918,
+    "y": 67.588,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 295.663,
+    "y": 90.928,
+    "angle": 20.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Azgalist",
+    "color": "#3F893D"
+   },
+   "number": {
+    "x": 242.146,
+    "y": 71.443,
+    "angle": 20.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#3F893D"
+   }
+  },
+  {
+   "var": "AGRARIAN",
+   "x": 240.201,
+   "y": 51.825,
+   "angle": -75.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#8C5D28",
+   "trackColor": "#2D2016",
+   "emptyTrackColor": "#090E13",
+   "emptyFillColor": "#2D1F16",
+   "fill": {
+    "x": 240.199,
+    "y": 51.825,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 302.788,
+    "y": 69.766,
+    "angle": 15.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Agrarian",
+    "color": "#8C5D28"
+   },
+   "number": {
+    "x": 247.791,
+    "y": 55.017,
+    "angle": 15.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#8C5D28"
+   }
+  },
+  {
+   "var": "ARCANIST",
+   "x": 244.171,
+   "y": 35.662,
+   "angle": -80.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#415AA5",
+   "trackColor": "#101F3B",
+   "emptyTrackColor": "#020E1A",
+   "emptyFillColor": "#101E3B",
+   "fill": {
+    "x": 244.136,
+    "y": 35.672,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 308.092,
+    "y": 48.077,
+    "angle": 10.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Arcanist",
+    "color": "#415AA5"
+   },
+   "number": {
+    "x": 251.997,
+    "y": 38.186,
+    "angle": 10.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#415AA5"
+   }
+  },
+  {
+   "var": "APOLITICAL",
+   "x": 246.843,
+   "y": 19.1,
+   "angle": -85.0,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#974594",
+   "trackColor": "#321835",
+   "emptyTrackColor": "#0A0D19",
+   "emptyFillColor": "#311835",
+   "fill": {
+    "x": 246.812,
+    "y": 19.109,
+    "growsUp": true,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": 311.597,
+    "y": 25.9,
+    "angle": 5.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "Apolitical",
+    "color": "#974594"
+   },
+   "number": {
+    "x": 254.844,
+    "y": 20.938,
+    "angle": 5.0,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "XX",
+    "color": "#974594"
+   }
+  },
+  {
+   "var": "CLERIC",
+   "x": -369.606,
+   "y": 17.239,
+   "angle": -90.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#C13B51",
+   "trackColor": "#421520",
+   "emptyTrackColor": "#110C15",
+   "emptyFillColor": "#411520",
+   "fill": {
+    "x": -244.605,
+    "y": 16.362,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -364.988,
+    "y": 39.073,
+    "angle": -0.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Cleric",
+    "color": "#C13B51"
+   },
+   "number": {
+    "x": -304.516,
+    "y": 17.925,
+    "angle": -0.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#C13B51"
+   }
+  },
+  {
+   "var": "ROGUE",
+   "x": -368.123,
+   "y": 45.378,
+   "angle": -95.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#B9C03B",
+   "trackColor": "#3F431A",
+   "emptyTrackColor": "#0F1714",
+   "emptyFillColor": "#3E431A",
+   "fill": {
+    "x": -243.654,
+    "y": 33.6,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -361.56,
+    "y": 66.716,
+    "angle": -5.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Rogue",
+    "color": "#B9C03B"
+   },
+   "number": {
+    "x": -303.22,
+    "y": 40.388,
+    "angle": -5.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#B9C03B"
+   }
+  },
+  {
+   "var": "WIZARD",
+   "x": -364.109,
+   "y": 73.27,
+   "angle": -100.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#415AA5",
+   "trackColor": "#101F3B",
+   "emptyTrackColor": "#020E1A",
+   "emptyFillColor": "#101E3B",
+   "fill": {
+    "x": -241.182,
+    "y": 50.693,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -355.801,
+    "y": 93.998,
+    "angle": -10.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Wizard",
+    "color": "#415AA5"
+   },
+   "number": {
+    "x": -243.894,
+    "y": 52.366,
+    "angle": -10.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     1.0,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#415AA5"
+   }
+  },
+  {
+   "var": "DRUID_Choice",
+   "x": -357.551,
+   "y": 100.588,
+   "angle": -105.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#3F893D",
+   "trackColor": "#102F1A",
+   "emptyTrackColor": "#021214",
+   "emptyFillColor": "#0F2F1A",
+   "fill": {
+    "x": -237.025,
+    "y": 67.382,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -347.404,
+    "y": 120.465,
+    "angle": -15.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Druid",
+    "color": "#3F893D"
+   },
+   "number": {
+    "x": -294.491,
+    "y": 84.387,
+    "angle": -15.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#3F893D"
+   }
+  },
+  {
+   "var": "BARB_Choice",
+   "x": -348.6,
+   "y": 127.223,
+   "angle": -110.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#8C5D28",
+   "trackColor": "#2D2016",
+   "emptyTrackColor": "#090E13",
+   "emptyFillColor": "#2D1F16",
+   "fill": {
+    "x": -231.459,
+    "y": 83.67,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -336.809,
+    "y": 146.168,
+    "angle": -20.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Barbarian",
+    "color": "#8C5D28"
+   },
+   "number": {
+    "x": -287.186,
+    "y": 105.583,
+    "angle": -20.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#8C5D28"
+   }
+  },
+  {
+   "var": "BARD_Choice",
+   "x": -337.254,
+   "y": 152.747,
+   "angle": -115.403,
+   "w": 3.0,
+   "h": 125.0,
+   "color": "#974594",
+   "trackColor": "#321835",
+   "emptyTrackColor": "#0A0D19",
+   "emptyFillColor": "#311835",
+   "fill": {
+    "x": -224.329,
+    "y": 99.138,
+    "growsUp": false,
+    "min": 2,
+    "max": 125,
+    "maxValue": 20
+   },
+   "name": {
+    "x": -323.802,
+    "y": 170.583,
+    "angle": -25.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "size": 9,
+    "align": [
+     1,
+     1024
+    ],
+    "text": "Bard",
+    "color": "#974594"
+   },
+   "number": {
+    "x": -277.963,
+    "y": 125.841,
+    "angle": -25.403,
+    "w": 113.92,
+    "h": 20.74,
+    "pivot": [
+     0.5,
+     0.0
+    ],
+    "size": 9,
+    "align": [
+     4,
+     1024
+    ],
+    "text": "XX",
+    "color": "#974594"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2093 @@
+{
+ "poses": [
+  {
+   "folder": "Arms_raised",
+   "name": "Arms raised",
+   "weapons": []
+  },
+  {
+   "folder": "Crossbow",
+   "name": "Crossbow",
+   "weapons": [
+    "Ost_Crossbow"
+   ]
+  },
+  {
+   "folder": "One_hand",
+   "name": "One hand",
+   "weapons": [
+    "BrokenSword",
+    "FlameTongue",
+    "Kattegatt",
+    "Mace",
+    "Pickaxe",
+    "SimpleHammer",
+    "Sword",
+    "Unlucky_blade",
+    "Wand"
+   ]
+  },
+  {
+   "folder": "Over_the_shoulder",
+   "name": "Over the shoulder",
+   "weapons": [
+    "Sword",
+    "Caretaker",
+    "Spoon",
+    "Warhammer",
+    "Zweihander"
+   ]
+  },
+  {
+   "folder": "Planted",
+   "name": "Planted",
+   "weapons": [
+    "Staff_of_Strings",
+    "Spectral_Halberd",
+    "Spoon"
+   ]
+  },
+  {
+   "folder": "Salute",
+   "name": "Salute",
+   "weapons": []
+  },
+  {
+   "folder": "Spell",
+   "name": "Spell",
+   "weapons": []
+  },
+  {
+   "folder": "Thumbs_up",
+   "name": "Thumbs up",
+   "weapons": []
+  },
+  {
+   "folder": "Two_hands",
+   "name": "Two hands",
+   "weapons": [
+    "Caretaker",
+    "Spoon",
+    "Staff_of_Strings",
+    "Warhammer"
+   ]
+  }
+ ],
+ "items": {
+  "Item_Template": {
+   "name": "Item_Template",
+   "type": "Misc"
+  },
+  "Bonedust": {
+   "name": "Bonedust",
+   "type": "Incense"
+  },
+  "Bottle of Milk": {
+   "name": "Bottle of Milk",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CON",
+     -5
+    ]
+   ]
+  },
+  "Concentrated Rhubarb Ale": {
+   "name": "Concentrated Rhubarb Ale",
+   "type": "Potion"
+  },
+  "Crowns": {
+   "name": "Crowns",
+   "type": "Coin"
+  },
+  "Dreampatch": {
+   "name": "Dreampatch",
+   "type": "Incense"
+  },
+  "Garden Apple": {
+   "name": "Garden Apple",
+   "type": "Potion"
+  },
+  "Goodapple": {
+   "name": "Goodapple",
+   "type": "Scroll"
+  },
+  "Illymian Ointment": {
+   "name": "Illymian Ointment",
+   "type": "Potion"
+  },
+  "Incense": {
+   "name": "Incense",
+   "type": "Incense"
+  },
+  "Kardemum Treat": {
+   "name": "Kardemum Treat",
+   "type": "Potion"
+  },
+  "Pixie Dust Slush": {
+   "name": "Pixie Dust Slush",
+   "type": "Potion"
+  },
+  "Potion of Healing": {
+   "name": "Potion of Healing",
+   "type": "Potion"
+  },
+  "Potion of Supreme Healing": {
+   "name": "Potion of Supreme Healing",
+   "type": "Potion"
+  },
+  "Shard of Jor": {
+   "name": "Shard of Jor",
+   "type": "Shard"
+  },
+  "Slogdog": {
+   "name": "Slogdog",
+   "type": "Potion"
+  },
+  "Strange Mushroom Juice": {
+   "name": "Strange Mushroom Juice",
+   "type": "Potion"
+  },
+  "Svamp Extract": {
+   "name": "Svamp Extract",
+   "type": "Potion"
+  },
+  "The Mind Expansion": {
+   "name": "The Mind Expansion",
+   "type": "Potion"
+  },
+  "Vourgeni River Droplets": {
+   "name": "Vourgeni River Droplets",
+   "type": "Potion"
+  },
+  "Vyz Kha Ginger Drink": {
+   "name": "Vyz-Kha Ginger Drink",
+   "type": "Potion"
+  },
+  "'Helm'": {
+   "name": "'Helm'",
+   "type": "Head"
+  },
+  "Ancient Helm": {
+   "name": "Ancient Helm",
+   "type": "Head",
+   "mods": [
+    [
+     "WIS",
+     2
+    ],
+    [
+     "CHA",
+     -1
+    ],
+    [
+     "CON",
+     -1
+    ]
+   ],
+   "layer": "Greek",
+   "group": "GreatHelm"
+  },
+  "Armet": {
+   "name": "Armet",
+   "type": "Head",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ],
+    [
+     "WIS",
+     -1
+    ],
+    [
+     "INT",
+     -1
+    ]
+   ],
+   "layer": "Armet",
+   "group": "GreatHelm"
+  },
+  "Aventail": {
+   "name": "Aventail",
+   "type": "Head",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "CON",
+     1
+    ],
+    [
+     "CHA",
+     -2
+    ]
+   ],
+   "layer": "Aventail",
+   "group": "GreatHelm"
+  },
+  "Basinet": {
+   "name": "Basinet",
+   "type": "Head",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "INT",
+     1
+    ],
+    [
+     "CON",
+     -2
+    ]
+   ],
+   "layer": "Basinet",
+   "group": "GreatHelm"
+  },
+  "Bucket": {
+   "name": "Bucket",
+   "type": "Head",
+   "mods": [
+    [
+     "STR",
+     2
+    ],
+    [
+     "WIS",
+     -2
+    ]
+   ],
+   "layer": "Bucket",
+   "group": "GreatHelm"
+  },
+  "Frog-mouth": {
+   "name": "Frog-mouth",
+   "type": "Head",
+   "mods": [
+    [
+     "CHA",
+     2
+    ],
+    [
+     "DEX",
+     -2
+    ]
+   ],
+   "layer": "FrogMouth",
+   "group": "GreatHelm"
+  },
+  "Giant's Thimble": {
+   "name": "Giant's Thimble",
+   "type": "Head",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CON",
+     1
+    ],
+    [
+     "INT",
+     -1
+    ],
+    [
+     "CHA",
+     -1
+    ]
+   ],
+   "layer": "Thimble",
+   "group": "GreatHelm"
+  },
+  "Pot": {
+   "name": "Pot",
+   "type": "Head",
+   "mods": [
+    [
+     "CON",
+     2
+    ],
+    [
+     "INT",
+     -2
+    ]
+   ],
+   "layer": "Pot",
+   "group": "GreatHelm"
+  },
+  "Sallet": {
+   "name": "Sallet",
+   "type": "Head",
+   "mods": [
+    [
+     "DEX",
+     2
+    ],
+    [
+     "STR",
+     -2
+    ]
+   ],
+   "layer": "Salett",
+   "group": "GreatHelm"
+  },
+  "Amethyst": {
+   "name": "Amethyst",
+   "type": "Misc",
+   "mods": [
+    [
+     "CHA",
+     1
+    ],
+    [
+     "INT",
+     -1
+    ]
+   ]
+  },
+  "Amulet of Annihilation": {
+   "name": "Amulet of Annihilation",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     2
+    ],
+    [
+     "INT",
+     1
+    ]
+   ]
+  },
+  "Bag of Holding": {
+   "name": "Bag of Holding",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "INT",
+     -1
+    ]
+   ]
+  },
+  "Basilisk Trophy": {
+   "name": "Basilisk Trophy",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CON",
+     1
+    ],
+    [
+     "CHA",
+     -2
+    ]
+   ]
+  },
+  "Bracers of Thievery": {
+   "name": "Bracers of Thievery",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     2
+    ]
+   ]
+  },
+  "Deck of Many Things": {
+   "name": "Deck of Many Things",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     -4
+    ]
+   ]
+  },
+  "Docile Stress Cube": {
+   "name": "Docile Stress Cube",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "Emerald": {
+   "name": "Emerald",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ],
+    [
+     "INT",
+     -1
+    ]
+   ]
+  },
+  "Empty Efreeti Bottle": {
+   "name": "Empty Efreeti Bottle",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CON",
+     -1
+    ]
+   ]
+  },
+  "Enchanted Wisdom Tooth": {
+   "name": "Enchanted Wisdom Tooth",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     2
+    ]
+   ]
+  },
+  "Esoteric Lockpick": {
+   "name": "Esoteric Lockpick",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     2
+    ]
+   ]
+  },
+  "Filled Efreeti Bottle": {
+   "name": "Filled Efreeti Bottle",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CON",
+     1
+    ]
+   ]
+  },
+  "Holy Symbol of Whitemane": {
+   "name": "Holy Symbol of Whitemane",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ]
+   ]
+  },
+  "Incense Bowl": {
+   "name": "Incense Bowl",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CHA",
+     -1
+    ],
+    [
+     "CON",
+     -1
+    ]
+   ]
+  },
+  "Jacinth": {
+   "name": "Jacinth",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "INT",
+     -1
+    ]
+   ]
+  },
+  "Melted Illym Brooch": {
+   "name": "Melted Illym Brooch",
+   "type": "Misc",
+   "mods": [
+    [
+     "CHA",
+     2
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "Obsidian Amulet": {
+   "name": "Obsidian Amulet",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ]
+   ]
+  },
+  "Paladin's Insignia": {
+   "name": "Paladin's Insignia",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ]
+   ]
+  },
+  "Periapt of Health": {
+   "name": "Periapt of Health",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     2
+    ]
+   ]
+  },
+  "Ring of Protection": {
+   "name": "Ring of Protection",
+   "type": "Misc"
+  },
+  "Ring of Regeneration": {
+   "name": "Ring of Regeneration",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     1
+    ]
+   ]
+  },
+  "Ring of Spell Storing": {
+   "name": "Ring of Spell Storing",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     2
+    ]
+   ]
+  },
+  "Ring of Spent Wishes": {
+   "name": "Ring of Spent Wishes",
+   "type": "Misc",
+   "mods": [
+    [
+     "CHA",
+     2
+    ]
+   ]
+  },
+  "Sending Pebble": {
+   "name": "Sending Pebble",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ]
+   ]
+  },
+  "Sloshy Stress Cube": {
+   "name": "Sloshy Stress Cube",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     1
+    ]
+   ]
+  },
+  "Spell Scroll of Detect Poison and Disease": {
+   "name": "Spell Scroll of Detect Poison and Disease",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "Spent Ring of Spell Storing": {
+   "name": "Spent Ring of Spell Storing",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "Stress Cube": {
+   "name": "Stress Cube",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ]
+   ]
+  },
+  "Troll Tooth": {
+   "name": "Troll Tooth",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ]
+   ]
+  },
+  "Wisdom Tooth": {
+   "name": "Wisdom Tooth",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "Belt of Dwarvenkind": {
+   "name": "Belt of Dwarvenkind",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     2
+    ],
+    [
+     "DEX",
+     -1
+    ]
+   ],
+   "layer": "Belt_of_Dwarvenkind"
+  },
+  "Boots of Elvenkind": {
+   "name": "Boots of Elvenkind",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     3
+    ]
+   ],
+   "layer": "AirElronds",
+   "group": "Boots"
+  },
+  "Bronze Shield": {
+   "name": "Bronze Shield",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Bronze_shield"
+  },
+  "Esoteric Pocket Watch": {
+   "name": "Esoteric Pocket Watch",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     1
+    ]
+   ],
+   "layer": "PocketWatch"
+  },
+  "Flower Crown": {
+   "name": "Flower Crown",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "FlowerCrown"
+  },
+  "Gauntlets of Ogre Power": {
+   "name": "Gauntlets of Ogre Power",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     3
+    ]
+   ],
+   "layer": "OgrePower",
+   "group": "Gloves"
+  },
+  "Ioun Stone, Fortitude": {
+   "name": "Ioun Stone, Fortitude",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     3
+    ]
+   ],
+   "layer": "iounstone2"
+  },
+  "Ioun Stone, Insight": {
+   "name": "Ioun Stone, Insight",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     3
+    ]
+   ],
+   "layer": "iounstone"
+  },
+  "Mephit Mask": {
+   "name": "Mephit Mask",
+   "type": "Misc",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "MephitMask"
+  },
+  "Mimic Cloak": {
+   "name": "Mimic Cloak",
+   "type": "Misc",
+   "layer": "Scarf_Mimic",
+   "group": "Scarf"
+  },
+  "Movable Rod": {
+   "name": "Movable Rod",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     1
+    ]
+   ],
+   "layer": "Rod"
+  },
+  "Pavise": {
+   "name": "Pavise",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "INT",
+     1
+    ]
+   ],
+   "layer": "Pavise"
+  },
+  "Plume of Righteousness": {
+   "name": "Plume of Righteousness",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     1
+    ]
+   ],
+   "layer": "SeagullFeather"
+  },
+  "Rûn Fackla": {
+   "name": "Rûn Fackla",
+   "type": "Misc",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Rune_torch"
+  },
+  "Tattered Cloak": {
+   "name": "Tattered Cloak",
+   "type": "Misc",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "CHA",
+     -1
+    ]
+   ],
+   "layer": "Tattered_Cloak",
+   "group": "Scarf"
+  },
+  "Tiny Dictator": {
+   "name": "Tiny Dictator",
+   "type": "Misc",
+   "mods": [
+    [
+     "INT",
+     2
+    ]
+   ],
+   "layer": "TinyDictator"
+  },
+  "Wood Shield": {
+   "name": "Wood Shield",
+   "type": "Misc",
+   "mods": [
+    [
+     "STR",
+     2
+    ],
+    [
+     "CHA",
+     -1
+    ]
+   ],
+   "layer": "woodShield"
+  },
+  "Beyond Reeds": {
+   "name": "Beyond Reeds",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     2
+    ]
+   ]
+  },
+  "Book of the Mind, Sixth Edition": {
+   "name": "Book of the Mind, Sixth Edition",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "CON",
+     2
+    ]
+   ]
+  },
+  "Collected Chants of Norvik": {
+   "name": "Collected Chants of Norvik",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "STR",
+     2
+    ]
+   ]
+  },
+  "Dark Grimoire": {
+   "name": "Dark Grimoire",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "CHA",
+     2
+    ]
+   ]
+  },
+  "Green Ledger": {
+   "name": "Green Ledger",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "WIS",
+     2
+    ]
+   ]
+  },
+  "Hex Weekly": {
+   "name": "Hex Weekly",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "WIS",
+     2
+    ],
+    [
+     "STR",
+     -3
+    ]
+   ]
+  },
+  "Modern Man, A Guide": {
+   "name": "Modern Man, A Guide",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "News in Norvik": {
+   "name": "News in Norvik",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "CHA",
+     1
+    ]
+   ]
+  },
+  "Norvikian Post": {
+   "name": "Norvikian Post",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     1
+    ]
+   ]
+  },
+  "Prayer Book": {
+   "name": "Prayer Book",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     2
+    ]
+   ]
+  },
+  "Ruined Prayer Book": {
+   "name": "Ruined Prayer Book",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     -3
+    ]
+   ]
+  },
+  "SHIVERS & SHRIEKS": {
+   "name": "SHIVERS & SHRIEKS",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "The Azgal Chant, Election Issue": {
+   "name": "The Azgal Chant, Election Issue",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "The Azgal Chant": {
+   "name": "The Azgal Chant",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "WIS",
+     1
+    ]
+   ]
+  },
+  "The Undercommon": {
+   "name": "The Undercommon",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "CON",
+     -1
+    ]
+   ]
+  },
+  "To Tame a Dame": {
+   "name": "To Tame a Dame",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "STR",
+     2
+    ],
+    [
+     "CHA",
+     -2
+    ]
+   ]
+  },
+  "Adamantine Warhammer": {
+   "name": "Adamantine Warhammer",
+   "type": "Weapon",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ]
+   ],
+   "layer": "Warhammer"
+  },
+  "Broken Sword": {
+   "name": "Broken Sword",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ],
+   "layer": "BrokenSword"
+  },
+  "Caretaker": {
+   "name": "Caretaker",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ]
+   ],
+   "layer": "Caretaker"
+  },
+  "Flame Tongue": {
+   "name": "Flame Tongue",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     3
+    ]
+   ],
+   "layer": "FlameTongue"
+  },
+  "Kattegatt": {
+   "name": "Kattegatt",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "DEX",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Kattegatt"
+  },
+  "Light Crossbow": {
+   "name": "Light Crossbow",
+   "type": "Weapon",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Ost_Crossbow"
+  },
+  "Mace of Terror": {
+   "name": "Mace of Terror",
+   "type": "Weapon",
+   "mods": [
+    [
+     "CON",
+     2
+    ],
+    [
+     "WIS",
+     1
+    ],
+    [
+     "STR",
+     -2
+    ]
+   ],
+   "layer": "Mace"
+  },
+  "Moralizing Kattegatt": {
+   "name": "Moralizing Kattegatt",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "DEX",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Zweihander"
+  },
+  "Petrified Longbow": {
+   "name": "Petrified Longbow",
+   "type": "Weapon",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "CON",
+     1
+    ]
+   ],
+   "layer": "Petrified_Bow"
+  },
+  "Pickaxe of Secrets": {
+   "name": "Pickaxe of Secrets",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "INT",
+     1
+    ]
+   ],
+   "layer": "Pickaxe"
+  },
+  "Simple Hammer": {
+   "name": "Simple Hammer",
+   "type": "Weapon",
+   "mods": [
+    [
+     "CON",
+     1
+    ]
+   ],
+   "layer": "SimpleHammer"
+  },
+  "Spectral Halberd": {
+   "name": "Spectral Halberd",
+   "type": "Weapon",
+   "mods": [
+    [
+     "INT",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Spectral_Halberd"
+  },
+  "Staff of Strings": {
+   "name": "Staff of Strings",
+   "type": "Weapon",
+   "mods": [
+    [
+     "INT",
+     2
+    ],
+    [
+     "CON",
+     2
+    ]
+   ],
+   "layer": "Staff_of_Strings"
+  },
+  "Tol's Sword": {
+   "name": "Tol's Sword",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     4
+    ]
+   ],
+   "layer": "Sword"
+  },
+  "Undermining Kattegatt": {
+   "name": "Undermining Kattegatt",
+   "type": "Weapon",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "DEX",
+     1
+    ],
+    [
+     "WIS",
+     1
+    ]
+   ],
+   "layer": "Zweihander"
+  },
+  "Unluck Blade": {
+   "name": "Unluck Blade",
+   "type": "Weapon",
+   "mods": [
+    [
+     "DEX",
+     3
+    ],
+    [
+     "CON",
+     -1
+    ]
+   ],
+   "layer": "Unlucky_blade"
+  },
+  "Wand of Empathy": {
+   "name": "Wand of Empathy",
+   "type": "Weapon",
+   "mods": [
+    [
+     "CHA",
+     3
+    ]
+   ],
+   "layer": "Wand"
+  },
+  "Wooden Spoon": {
+   "name": "Wooden Spoon",
+   "type": "Weapon",
+   "mods": [
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CON",
+     1
+    ]
+   ],
+   "layer": "Spoon"
+  },
+  "Arcane Music Box": {
+   "name": "Arcane Music Box",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CHA",
+     -2
+    ]
+   ]
+  },
+  "Black Rat": {
+   "name": "Black Rat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CON",
+     -1
+    ]
+   ]
+  },
+  "Burnt Brachen": {
+   "name": "Burnt Brachen",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "Cranium Ant": {
+   "name": "Cranium Ant",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "STR",
+     -2
+    ]
+   ]
+  },
+  "Crypt Key": {
+   "name": "Crypt Key",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CON",
+     1
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "Fancy Hat": {
+   "name": "Fancy Hat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "STR",
+     -1
+    ]
+   ]
+  },
+  "Green Rat": {
+   "name": "Green Rat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "Key to Nowhere": {
+   "name": "Key to Nowhere",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "WIS",
+     2
+    ],
+    [
+     "DEX",
+     1
+    ]
+   ]
+  },
+  "Lingonberries": {
+   "name": "Lingonberries",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "WIS",
+     1
+    ],
+    [
+     "CHA",
+     -3
+    ]
+   ]
+  },
+  "Maw Pie": {
+   "name": "Maw Pie",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CON",
+     -2
+    ]
+   ]
+  },
+  "Oily Instructions": {
+   "name": "Oily Instructions",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     -2
+    ]
+   ]
+  },
+  "Old Paper": {
+   "name": "Old Paper",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     2
+    ],
+    [
+     "WIS",
+     -2
+    ]
+   ]
+  },
+  "Orange Ledger": {
+   "name": "Orange Ledger",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "STR",
+     -2
+    ],
+    [
+     "WIS",
+     -2
+    ]
+   ]
+  },
+  "Piece of Paper": {
+   "name": "Piece of Paper",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "STR",
+     -2
+    ]
+   ]
+  },
+  "PPG Documents": {
+   "name": "PPG Documents",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     -1
+    ],
+    [
+     "WIS",
+     -1
+    ]
+   ]
+  },
+  "Red Rat": {
+   "name": "Red Rat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "STR",
+     -1
+    ]
+   ]
+  },
+  "Resistance Note": {
+   "name": "Resistance Note",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "STR",
+     1
+    ],
+    [
+     "WIS",
+     -2
+    ]
+   ]
+  },
+  "Scroll of Astral Projection": {
+   "name": "Scroll of Astral Projection",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     -3
+    ],
+    [
+     "CON",
+     -3
+    ]
+   ]
+  },
+  "Scroll of Wish": {
+   "name": "Scroll of Wish",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     -3
+    ],
+    [
+     "WIS",
+     -3
+    ]
+   ]
+  },
+  "Snell's Notepad": {
+   "name": "Snell's Notepad",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     1
+    ],
+    [
+     "CHA",
+     1
+    ],
+    [
+     "STR",
+     -2
+    ]
+   ]
+  },
+  "Tavern Key": {
+   "name": "Tavern Key",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CHA",
+     1
+    ]
+   ]
+  },
+  "Tower Key": {
+   "name": "Tower Key",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "STR",
+     1
+    ]
+   ]
+  },
+  "Ukkul Leaves": {
+   "name": "Ukkul Leaves",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CHA",
+     -3
+    ]
+   ]
+  },
+  "Voting Card": {
+   "name": "Voting Card",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "INT",
+     -1
+    ]
+   ]
+  },
+  "Wet Deed": {
+   "name": "Wet Deed",
+   "type": "Spellbook",
+   "mods": [
+    [
+     "DEX",
+     4
+    ]
+   ]
+  },
+  "White Rat": {
+   "name": "White Rat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "CHA",
+     -1
+    ]
+   ]
+  },
+  "Yellow Rat": {
+   "name": "Yellow Rat",
+   "type": "KeyItem",
+   "mods": [
+    [
+     "DEX",
+     -1
+    ]
+   ]
+  },
+  "Augury": {
+   "name": "Augury",
+   "type": "Scroll"
+  },
+  "Aura of Vitality": {
+   "name": "Aura of Vitality",
+   "type": "Scroll"
+  },
+  "Barkskin": {
+   "name": "Barkskin",
+   "type": "Scroll"
+  },
+  "Bless": {
+   "name": "Bless",
+   "type": "Scroll"
+  },
+  "Caelum's Mage Hand": {
+   "name": "Caelum's Mage Hand",
+   "type": "Scroll"
+  },
+  "Charm Person": {
+   "name": "Charm Person",
+   "type": "Scroll"
+  },
+  "Comprehend Languages": {
+   "name": "Comprehend Languages",
+   "type": "Scroll"
+  },
+  "Crusader's Mantle": {
+   "name": "Crusader's Mantle",
+   "type": "Scroll"
+  },
+  "Cure Wounds": {
+   "name": "Cure Wounds",
+   "type": "Scroll"
+  },
+  "Dancing Light": {
+   "name": "Dancing Light",
+   "type": "Scroll"
+  },
+  "Detect Alignment": {
+   "name": "Detect Alignment",
+   "type": "Scroll"
+  },
+  "Detect Secrets": {
+   "name": "Detect Secrets",
+   "type": "Scroll"
+  },
+  "Detect Thoughts": {
+   "name": "Detect Thoughts",
+   "type": "Scroll"
+  },
+  "Divine Hex": {
+   "name": "Divine Hex",
+   "type": "Scroll"
+  },
+  "Druidcraft": {
+   "name": "Druidcraft",
+   "type": "Scroll"
+  },
+  "Enhance Ability": {
+   "name": "Enhance Ability",
+   "type": "Scroll"
+  },
+  "Grease": {
+   "name": "Grease",
+   "type": "Scroll"
+  },
+  "Inflict Wounds": {
+   "name": "Inflict Wounds",
+   "type": "Scroll"
+  },
+  "Knock": {
+   "name": "Knock",
+   "type": "Scroll"
+  },
+  "Prayer of Healing": {
+   "name": "Prayer of Healing",
+   "type": "Scroll"
+  },
+  "Protection from Evil and Good and Etcetera": {
+   "name": "Protection from Evil and Good and Etcetera",
+   "type": "Scroll"
+  },
+  "Revivify": {
+   "name": "Revivify",
+   "type": "Scroll"
+  },
+  "Shield of Faith": {
+   "name": "Shield of Faith",
+   "type": "Scroll"
+  },
+  "Speak with Animals": {
+   "name": "Speak with Animals",
+   "type": "Scroll"
+  },
+  "Speak with Dead": {
+   "name": "Speak with Dead",
+   "type": "Scroll"
+  },
+  "Speak with Plants": {
+   "name": "Speak with Plants",
+   "type": "Scroll"
+  },
+  "Thaumaturgy": {
+   "name": "Thaumaturgy",
+   "type": "Scroll"
+  },
+  "Turn Undead": {
+   "name": "Turn Undead",
+   "type": "Scroll"
+  },
+  "Zone of Truth": {
+   "name": "Zone of Truth",
+   "type": "Scroll"
+  }
+ },
+ "feats": {
+  "Lone Cleric": {
+   "name": "Lone Cleric",
+   "ability": "STR",
+   "key": "FEAT_LONE"
+  },
+  "Master Memorizer": {
+   "name": "Master Memorizer",
+   "ability": "INT",
+   "key": "FEAT_MEMORIZER"
+  },
+  "Friendly Company": {
+   "name": "Friendly Company",
+   "ability": "CHA",
+   "key": "FEAT_COMPANY"
+  },
+  "Infectious Paranoia": {
+   "name": "Infectious Paranoia",
+   "ability": "DEX",
+   "key": "FEAT_PARANOIA"
+  },
+  "Survival of the Fittest": {
+   "name": "Survival of the Fittest",
+   "ability": "CON",
+   "key": "FEAT_SURVIVAL"
+  },
+  "Reading the Room": {
+   "name": "Reading the Room",
+   "ability": "CHA",
+   "key": "FEAT_EYE"
+  },
+  "Luck of the Fool": {
+   "name": "Luck of the Fool",
+   "ability": "CHA",
+   "key": "FEAT_LUCK"
+  },
+  "Dungeoneering Reflexes": {
+   "name": "Dungeoneering Reflexes",
+   "ability": "DEX",
+   "key": "FEAT_MUSH"
+  },
+  "Professional Cleric": {
+   "name": "Professional Cleric",
+   "ability": "STR",
+   "key": "FEAT_PROF"
+  },
+  "Curved, Yet Balanced Bell": {
+   "name": "Curved, Yet Balanced Bell",
+   "ability": "INT",
+   "key": "FEAT_BALANCE"
+  },
+  "Dark Belly of the Soul": {
+   "name": "Dark Belly of the Soul",
+   "ability": "CON",
+   "key": "FEAT_BELLY"
+  },
+  "Hjârtat Mitt": {
+   "name": "Hjârtat Mitt",
+   "ability": "WIS",
+   "key": "FEAT_HJARTA"
+  },
+  "A Good Man": {
+   "name": "A Good Man",
+   "ability": "STR",
+   "key": "FEAT_MAN"
+  },
+  "Fragile Immortality": {
+   "name": "Fragile Immortality",
+   "ability": "DEX",
+   "key": "FEAT_FRAGILE"
+  },
+  "Imperial Dream": {
+   "name": "Imperial Dream",
+   "ability": "INT",
+   "key": "FEAT_DREAM"
+  },
+  "Beautiful Lie": {
+   "name": "Beautiful Lie",
+   "ability": "CHA",
+   "key": "FEAT_LIE"
+  },
+  "Nationalist": {
+   "name": "Nationalist",
+   "ability": "STR",
+   "key": "FEAT_NAT"
+  },
+  "Freestrider": {
+   "name": "Freestrider",
+   "ability": "DEX",
+   "key": "FEAT_FRE"
+  },
+  "Azgalist": {
+   "name": "Azgalist",
+   "ability": "WIS",
+   "key": "FEAT_AZG"
+  },
+  "Arcanist": {
+   "name": "Arcanist",
+   "ability": "INT",
+   "key": "FEAT_ARC"
+  },
+  "Agrarian": {
+   "name": "Agrarian",
+   "ability": "CON",
+   "key": "FEAT_AGR"
+  },
+  "Apolitical": {
+   "name": "Apolitical",
+   "ability": "CHA",
+   "key": "FEAT_APO"
+  },
+  "Money Talks": {
+   "name": "Money Talks",
+   "ability": "DEX",
+   "key": "FEAT_MONEY"
+  },
+  "Azgalian Spirit": {
+   "name": "Azgalian Spirit",
+   "ability": "WIS",
+   "key": "FEAT_SPIRIT"
+  },
+  "Lady Fair": {
+   "name": "Lady Fair",
+   "ability": "WIS",
+   "key": "FEAT_FEMI"
+  },
+  "Future Patriarch": {
+   "name": "Future Patriarch",
+   "ability": "STR",
+   "key": "FEAT_MASC"
+  },
+  "Mass Media Propaganda": {
+   "name": "Mass Media Propaganda",
+   "ability": "INT",
+   "key": "FEAT_PRINT"
+  },
+  "Human-Dwarf Unity": {
+   "name": "Human-Dwarf Unity",
+   "ability": "WIS",
+   "key": "FEAT_UNITY"
+  },
+  "Azgalian Endurance": {
+   "name": "Azgalian Endurance",
+   "ability": "CON",
+   "key": "FEAT_ENDURE"
+  },
+  "Defend the City": {
+   "name": "Defend the City",
+   "ability": "STR",
+   "key": "FEAT_DEFEND"
+  },
+  "True Norvikian": {
+   "name": "True Norvikian",
+   "ability": "DEX",
+   "key": "FEAT_TRUE"
+  },
+  "Leviathan Apparatus": {
+   "name": "Leviathan Apparatus",
+   "ability": "CON",
+   "key": "FEAT_MIGHT"
+  },
+  "Unstoppable Force": {
+   "name": "Unstoppable Force",
+   "ability": "STR",
+   "key": "FEAT_FORCE"
+  },
+  "Invisible Hand": {
+   "name": "Invisible Hand",
+   "ability": "DEX",
+   "key": "FEAT_HAND"
+  },
+  "Immovable Object": {
+   "name": "Immovable Object",
+   "ability": "CHA",
+   "key": "FEAT_OBJECT"
+  },
+  "Voice of God": {
+   "name": "Voice of God",
+   "ability": "STR",
+   "key": "FEAT_VOICE"
+  },
+  "Stringmaster": {
+   "name": "Stringmaster",
+   "ability": "INT",
+   "key": "FEAT_STRING"
+  },
+  "Communing Patron": {
+   "name": "Communing Patron",
+   "ability": "CHA",
+   "key": "FEAT_PATRON"
+  },
+  "Almost Lichdom": {
+   "name": "Almost Lichdom",
+   "ability": "INT",
+   "key": "FEAT_LICH"
+  },
+  "Esoteric Neuroticism": {
+   "name": "Esoteric Neuroticism",
+   "ability": "WIS",
+   "key": "FEAT_NEURO"
+  },
+  "Blood Magic": {
+   "name": "Blood Magic",
+   "ability": "CON",
+   "key": "FEAT_BLOOD"
+  },
+  "The Cleric": {
+   "name": "The Cleric",
+   "ability": "STR",
+   "key": "FEAT_CLERIC"
+  },
+  "Dick-Ass Rogue": {
+   "name": "Dick-Ass Rogue",
+   "ability": "DEX",
+   "key": "FEAT_ROGUE"
+  },
+  "God-Emperor Wizard": {
+   "name": "God-Emperor Wizard",
+   "ability": "INT",
+   "key": "FEAT_WIZARD"
+  },
+  "Askanii Barbarian": {
+   "name": "Askanii Barbarian",
+   "ability": "CON",
+   "key": "FEAT_BARB"
+  },
+  "Lore-Seeking Bard": {
+   "name": "Lore-Seeking Bard",
+   "ability": "CHA",
+   "key": "FEAT_BARD"
+  },
+  "Friendly Local Druid": {
+   "name": "Friendly Local Druid",
+   "ability": "WIS",
+   "key": "FEAT_DRUID"
+  },
+  "Leyline Hook": {
+   "name": "Leyline Hook",
+   "ability": "CHA",
+   "key": "FEAT_LEYLINE"
+  },
+  "Millennia Guardian": {
+   "name": "Millennia Guardian",
+   "ability": "CON",
+   "key": "FEAT_MILL"
+  },
+  "Positive Tingle": {
+   "name": "Positive Tingle",
+   "ability": "WIS",
+   "key": "FEAT_TINGLE"
+  },
+  "Scribble the Margins": {
+   "name": "Scribble the Margins",
+   "ability": "INT",
+   "key": "FEAT_SCRIBBLE"
+  },
+  "Democratic Herald": {
+   "name": "Democratic Herald",
+   "ability": "DEX",
+   "key": "FEAT_DEM"
+  }
+ }
+}
